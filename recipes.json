@@ -1,0 +1,382 @@
+{
+  "revision": "2026-08-26T00:00:00Z",
+  "recipes": [
+    {
+      "id": "cinnamon-rolls",
+      "title": "Cinnamon Rolls",
+      "kicker": "Breakfast · yeasted · make-ahead",
+      "source": "Love and Lemons, adapted from Oh She Glows",
+      "sourceUrl": "https://www.loveandlemons.com/cinnamon-rolls/",
+      "baseYield": 12,
+      "yieldUnit": "rolls",
+      "meta": [
+        {
+          "label": "Hands on",
+          "value": "30 min"
+        },
+        {
+          "label": "Rising",
+          "value": "2 hours"
+        },
+        {
+          "label": "Bake",
+          "value": "25–30 min"
+        },
+        {
+          "label": "Tin",
+          "value": "20 × 28 cm"
+        }
+      ],
+      "readFirst": {
+        "lede": "Four things decide whether these work. Everything else is detail.",
+        "items": [
+          {
+            "t": "Weigh the flour",
+            "b": "345 g is the target. The dough will feel wetter than you expect — that is correct. Resist adding more than a dusting while kneading."
+          },
+          {
+            "t": "Watch the water",
+            "b": "40–46 °C for proofing. Hotter kills the yeast. If it doesn't foam in 5 minutes, throw it out and start again — nothing later can rescue it."
+          },
+          {
+            "t": "Both rises, in full",
+            "b": "One hour for the dough, one hour once shaped. The second rise is the one people skip and the one that makes them fluffy."
+          },
+          {
+            "t": "Ten minutes, then glaze",
+            "b": "Hotter and the glaze slides off. Cooler and it won't ooze. Ten minutes out of the oven is the window."
+          }
+        ]
+      },
+      "toppings": [
+        {
+          "id": "vanilla",
+          "label": "Vanilla glaze"
+        },
+        {
+          "id": "cream",
+          "label": "Cream cheese"
+        },
+        {
+          "id": "lemon",
+          "label": "Lemon glaze"
+        }
+      ],
+      "groups": [
+        {
+          "name": "Yeast starter",
+          "items": [
+            {
+              "q": 120,
+              "u": "ml",
+              "n": "Warm water",
+              "note": "40–46 °C",
+              "step": "d1"
+            },
+            {
+              "q": 7,
+              "u": "g",
+              "n": "Active dry or instant yeast",
+              "note": "1 sachet",
+              "step": "d1",
+              "flat": true
+            },
+            {
+              "q": 4,
+              "u": "g",
+              "n": "Caster sugar",
+              "note": "1 tsp",
+              "step": "d1",
+              "flat": true
+            }
+          ]
+        },
+        {
+          "name": "Dough",
+          "items": [
+            {
+              "q": 75,
+              "u": "g",
+              "n": "Butter, melted",
+              "step": "d2"
+            },
+            {
+              "q": 120,
+              "u": "ml",
+              "n": "Milk",
+              "note": "room temperature",
+              "step": "d2"
+            },
+            {
+              "q": 65,
+              "u": "g",
+              "n": "Caster sugar",
+              "step": "d2"
+            },
+            {
+              "q": 6,
+              "u": "g",
+              "n": "Fine sea salt",
+              "step": "d2",
+              "flat": true
+            },
+            {
+              "q": 345,
+              "u": "g",
+              "n": "Plain flour",
+              "note": "plus a dusting for kneading",
+              "step": "d3"
+            }
+          ]
+        },
+        {
+          "name": "Filling",
+          "items": [
+            {
+              "q": 110,
+              "u": "g",
+              "n": "Dark brown sugar",
+              "note": "packed",
+              "step": "f1"
+            },
+            {
+              "q": 12,
+              "u": "g",
+              "n": "Ground cinnamon",
+              "step": "f1",
+              "flat": true
+            },
+            {
+              "q": 30,
+              "u": "g",
+              "n": "Butter, melted",
+              "note": "for brushing the dough",
+              "step": "f3"
+            }
+          ]
+        },
+        {
+          "name": "Vanilla glaze",
+          "topping": "vanilla",
+          "items": [
+            {
+              "q": 180,
+              "u": "g",
+              "n": "Icing sugar",
+              "note": "sifted",
+              "step": "t1"
+            },
+            {
+              "q": 52,
+              "u": "ml",
+              "n": "Milk",
+              "note": "start with 45, loosen from there",
+              "step": "t1"
+            },
+            {
+              "q": 2.5,
+              "u": "ml",
+              "n": "Vanilla extract",
+              "note": "½ tsp",
+              "step": "t1",
+              "flat": true
+            }
+          ]
+        },
+        {
+          "name": "Cream cheese frosting",
+          "topping": "cream",
+          "items": [
+            {
+              "q": 225,
+              "u": "g",
+              "n": "Full-fat block cream cheese",
+              "note": "softened, not the tub kind",
+              "step": "t1"
+            },
+            {
+              "q": 55,
+              "u": "g",
+              "n": "Unsalted butter",
+              "note": "room temperature",
+              "step": "t1"
+            },
+            {
+              "q": 240,
+              "u": "g",
+              "n": "Icing sugar",
+              "note": "the original says 480 g — start here and taste up",
+              "step": "t1"
+            },
+            {
+              "q": 1.25,
+              "u": "ml",
+              "n": "Vanilla extract",
+              "note": "¼ tsp",
+              "step": "t1",
+              "flat": true
+            },
+            {
+              "q": 0,
+              "u": "",
+              "n": "Sea salt",
+              "note": "a pinch, to taste",
+              "step": "t1",
+              "flat": true
+            }
+          ]
+        },
+        {
+          "name": "Lemon glaze",
+          "topping": "lemon",
+          "items": [
+            {
+              "q": 120,
+              "u": "g",
+              "n": "Icing sugar",
+              "step": "t1"
+            },
+            {
+              "q": 37,
+              "u": "ml",
+              "n": "Fresh lemon juice",
+              "note": "start with 30, loosen from there",
+              "step": "t1"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "name": "Dough",
+          "steps": [
+            {
+              "id": "d1",
+              "t": "Stir the water, yeast and the teaspoon of sugar together in a small bowl. Leave 5 minutes, until foamy on top."
+            },
+            {
+              "id": "d2",
+              "t": "In a medium bowl, combine the melted butter, milk, sugar and salt. Stir in the yeast mixture."
+            },
+            {
+              "id": "d3",
+              "t": "Put the flour in a large bowl, pour in the wet mixture and stir until it comes together. It will be sticky."
+            },
+            {
+              "id": "d4",
+              "t": "Knead roughly in the bowl, then turn out onto a floured surface and knead 3–4 minutes until smooth. Shape into a ball."
+            },
+            {
+              "id": "d5",
+              "t": "Butter a large bowl, add the dough, cover, and leave somewhere warm until doubled — about 1 hour."
+            }
+          ]
+        },
+        {
+          "name": "Filling and shaping",
+          "steps": [
+            {
+              "id": "f1",
+              "t": "Mix the brown sugar and cinnamon together."
+            },
+            {
+              "id": "f2",
+              "t": "Knock back the dough and roll it out on a floured surface to roughly 50 × 35 cm."
+            },
+            {
+              "id": "f3",
+              "t": "Brush with the melted butter and scatter the cinnamon sugar over it, leaving a 1 cm border clear."
+            },
+            {
+              "id": "f4",
+              "t": "Starting from a short 35 cm edge, roll tightly into a log. Slice into 12 with a sharp knife."
+            },
+            {
+              "id": "f5",
+              "t": "Sit them cut-side up in the greased dish, cover, and rise 1 hour."
+            }
+          ]
+        },
+        {
+          "name": "Baking",
+          "steps": [
+            {
+              "id": "o1",
+              "m": "oven",
+              "t": "Heat the oven to 175 °C, or 160 °C fan."
+            },
+            {
+              "id": "a1",
+              "m": "air",
+              "t": "Preheat the air fryer to 160 °C. Line the basket with parchment.",
+              "table": [
+                [
+                  "Packed into a small tin",
+                  "18–22 min"
+                ],
+                [
+                  "Spaced apart, not touching",
+                  "10–14 min"
+                ],
+                [
+                  "Done when the centre reads",
+                  "88 °C"
+                ]
+              ]
+            },
+            {
+              "id": "t1",
+              "t": "Make the topping."
+            },
+            {
+              "id": "o2",
+              "m": "oven",
+              "t": "Uncover and bake 25–30 minutes, until lightly golden."
+            },
+            {
+              "id": "a2",
+              "m": "air",
+              "t": "Air fry in batches of 4–6, leaving space between the rolls. Lay parchment over the tops halfway if they colour fast — tuck it under, or it will lift into the element."
+            },
+            {
+              "id": "z1",
+              "t": "Cool for 10 minutes, then glaze and serve warm."
+            }
+          ]
+        }
+      ],
+      "toppingSteps": {
+        "vanilla": "Whisk the icing sugar, 45 ml of the milk and the vanilla until smooth. Loosen with the rest of the milk if it's too thick to pour.",
+        "cream": "Beat the cream cheese and butter until smooth, then beat in the icing sugar and vanilla. Add more sugar a spoonful at a time to stiffen. Salt to taste.",
+        "lemon": "Whisk the icing sugar with 30 ml of the lemon juice, adding more until it pours in a smooth ribbon."
+      },
+      "notes": [
+        {
+          "b": "Overnight",
+          "t": "Assemble to the end of shaping, cover tightly and refrigerate instead of the second rise. Next morning, stand at room temperature for an hour, then bake as written."
+        },
+        {
+          "b": "Air fryer batching",
+          "t": "Twelve rolls will not fit. Crowding is the main cause of doughy middles — air fryers heat from above, so rolls that touch look done outside and stay raw inside."
+        },
+        {
+          "b": "Storage",
+          "t": "Airtight at room temperature, 2 days. Or freeze wrapped, up to 3 months; thaw overnight and reheat covered at 175 °C, glazing after."
+        },
+        {
+          "b": "Dairy-free",
+          "t": "Almond milk for the milk, melted coconut oil for the butter. There are no eggs in this dough, so that's the whole swap."
+        },
+        {
+          "b": "On the flour weight",
+          "t": "345 g assumes 125 g per cup. Some bakers work to 120 g, which would put you at 330 g — worth trying if your dough runs slack."
+        },
+        {
+          "b": "On the frosting",
+          "t": "The cream cheese quantity here is already halved from the original. Several bakers found the full 480 g of icing sugar overwhelming. Taste before you add more."
+        }
+      ],
+      "log": []
+    }
+  ]
+}
