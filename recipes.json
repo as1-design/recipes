@@ -1,5 +1,5 @@
 {
-  "revision": "2026-08-26T00:00:00Z",
+  "revision": "2026-08-27T00:00:00Z",
   "recipes": [
     {
       "id": "cinnamon-rolls",
@@ -20,7 +20,9 @@
         },
         {
           "label": "Bake",
-          "value": "25–30 min"
+          "value": "25–30 min",
+          "airLabel": "Air fry",
+          "airValue": "10–22 min"
         },
         {
           "label": "Tin",
