@@ -1,384 +1,5867 @@
 {
-  "revision": "2026-08-27T00:00:00Z",
-  "recipes": [
+ "v": 2,
+ "revision": "2026-11-14T16:00:00Z",
+ "chapters": [
+  {
+   "id": "rice",
+   "name": "Rice"
+  },
+  {
+   "id": "pasta",
+   "name": "Pasta"
+  },
+  {
+   "id": "protein",
+   "name": "Protein"
+  },
+  {
+   "id": "bakes",
+   "name": "Savoury bakes"
+  },
+  {
+   "id": "sweet",
+   "name": "Sweet things"
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks"
+  },
+  {
+   "id": "basics",
+   "name": "Basics"
+  }
+ ],
+ "kit": {
+  "air": "Air fryer",
+  "pressure": "Pressure cooker",
+  "saucepan": "Saucepan",
+  "wok": "Wok",
+  "oven": "Oven",
+  "fridge": "Fridge",
+  "espresso": "Espresso machine"
+ },
+ "larder": {
+  "oil": {
+   "n": "Cooking oil"
+  },
+  "salt": {
+   "n": "Salt"
+  },
+  "pepper": {
+   "n": "Black pepper"
+  },
+  "water": {
+   "n": "Water"
+  },
+  "rice": {
+   "n": "Rice"
+  },
+  "pasta": {
+   "n": "Pasta"
+  },
+  "potatoes": {
+   "n": "Potatoes"
+  },
+  "frozen-spinach": {
+   "n": "Frozen spinach"
+  },
+  "frozen-peas": {
+   "n": "Frozen peas"
+  },
+  "frozen-green-beans": {
+   "n": "Green beans (frozen)"
+  },
+  "pumpkin": {
+   "n": "Pumpkin"
+  },
+  "chickpeas": {
+   "n": "Cooked chickpeas"
+  },
+  "tofu": {
+   "n": "Firm tofu"
+  },
+  "corn": {
+   "n": "Sweetcorn"
+  },
+  "onion": {
+   "n": "Onions"
+  },
+  "garlic": {
+   "n": "Garlic"
+  },
+  "risotto-rice": {
+   "n": "Risotto rice (arborio)",
+   "loc": "arròs arbori (ca) · arroz arborio (es)"
+  },
+  "veg-stock": {
+   "n": "Vegetable stock",
+   "loc": "brou de verdures (ca) · caldo de verduras (es)"
+  },
+  "white-wine": {
+   "n": "Dry white wine",
+   "loc": "vi blanc sec (ca) · vino blanco seco (es)"
+  },
+  "butter": {
+   "n": "Butter"
+  },
+  "parmesan": {
+   "n": "Parmesan or other hard cheese",
+   "loc": "parmesà (ca) · parmesano (es)"
+  },
+  "dried-thyme": {
+   "n": "Dried thyme",
+   "loc": "farigola seca (ca) · tomillo seco (es)"
+  },
+  "dried-parsley": {
+   "n": "Dried parsley",
+   "loc": "julivert sec (ca) · perejil seco (es)"
+  },
+  "nutmeg": {
+   "n": "Ground nutmeg",
+   "loc": "nou moscada (ca) · nuez moscada (es)"
+  },
+  "cinnamon": {
+   "n": "Ground cinnamon",
+   "loc": "canyella (ca) · canela (es)"
+  },
+  "eggs": {
+   "n": "Eggs"
+  },
+  "sesame-oil": {
+   "n": "Toasted sesame oil",
+   "loc": "oli de sèsam (ca) · aceite de sésamo (es)"
+  },
+  "ginger": {
+   "n": "Fresh ginger",
+   "loc": "gingebre fresc (ca) · jengibre fresco (es)"
+  },
+  "smoked-paprika": {
+   "n": "Smoked paprika",
+   "loc": "pebre vermell fumat (ca) · pimentón ahumado (es)"
+  },
+  "turmeric": {
+   "n": "Ground turmeric",
+   "loc": "cúrcuma (ca, es)"
+  },
+  "soy-sauce": {
+   "n": "Soy sauce or tamari",
+   "loc": "salsa de soja (ca, es)"
+  },
+  "cumin-seeds": {
+   "n": "Cumin seeds",
+   "loc": "comí en gra (ca) · comino en grano (es)"
+  },
+  "ground-cumin": {
+   "n": "Ground cumin",
+   "loc": "comí mòlt (ca) · comino molido (es)"
+  },
+  "green-chilli": {
+   "n": "Green chilli",
+   "loc": "bitxo verd (ca) · guindilla verde (es)"
+  },
+  "tomatoes": {
+   "n": "Tomatoes (fresh or tinned)",
+   "loc": "tomàquet (ca) · tomate (es)"
+  },
+  "ground-coriander": {
+   "n": "Ground coriander",
+   "loc": "coriandre mòlt (ca) · cilantro molido (es)"
+  },
+  "chilli-powder": {
+   "n": "Mild chilli powder",
+   "loc": "bitxo en pols (ca) · guindilla molida (es)"
+  },
+  "garam-masala": {
+   "n": "Garam masala"
+  },
+  "red-lentils": {
+   "n": "Red lentils",
+   "loc": "llenties vermelles (ca) · lentejas rojas (es)"
+  },
+  "lime": {
+   "n": "Lime or lemon",
+   "loc": "llima o llimona (ca) · lima o limón (es)"
+  },
+  "fresh-coriander": {
+   "n": "Fresh coriander",
+   "loc": "coriandre fresc (ca) · cilantro fresco (es)"
+  },
+  "rosemary": {
+   "n": "Fresh rosemary",
+   "loc": "romaní (ca) · romero (es)"
+  },
+  "chilli-flakes": {
+   "n": "Chilli flakes",
+   "loc": "bitxo en flocs (ca) · guindilla en copos (es)"
+  },
+  "tomato-paste": {
+   "n": "Tomato paste",
+   "loc": "concentrat de tomàquet (ca) · tomate concentrado (es)"
+  },
+  "pesto": {
+   "n": "Basil pesto (jar)"
+  },
+  "basil": {
+   "n": "Fresh basil",
+   "loc": "alfàbrega (ca) · albahaca (es)"
+  },
+  "pecorino": {
+   "n": "Pecorino"
+  },
+  "pine-nuts": {
+   "n": "Pine nuts",
+   "loc": "pinyons (ca) · piñones (es)"
+  },
+  "garlic-powder": {
+   "n": "Garlic powder",
+   "loc": "all en pols (ca) · ajo en polvo (es)"
+  },
+  "ground-ginger": {
+   "n": "Ground ginger",
+   "loc": "gingebre mòlt (ca) · jengibre molido (es)"
+  },
+  "dry-sherry": {
+   "n": "Dry sherry (or Shaoxing wine)",
+   "loc": "vi de Xerès sec (ca) · jerez seco (es)"
+  },
+  "white-pepper": {
+   "n": "Ground white pepper",
+   "loc": "pebre blanc (ca) · pimienta blanca (es)"
+  },
+  "brown-sugar": {
+   "n": "Brown sugar",
+   "loc": "sucre moreno (ca) · azúcar moreno (es)"
+  },
+  "five-spice": {
+   "n": "Chinese five-spice",
+   "loc": "cinc espècies xineses (ca) · cinco especias chinas (es)"
+  },
+  "cornflour": {
+   "n": "Cornflour",
+   "loc": "maicena (ca, es)"
+  },
+  "curry-powder": {
+   "n": "Curry powder",
+   "loc": "curri en pols (ca) · curry en polvo (es)"
+  },
+  "passata": {
+   "n": "Passata",
+   "loc": "tomàquet triturat (ca) · tomate triturado (es)"
+  },
+  "coconut-milk": {
+   "n": "Coconut milk (tin)",
+   "loc": "llet de coco (ca) · leche de coco (es)"
+  },
+  "paprika": {
+   "n": "Paprika",
+   "loc": "pebre vermell (ca) · pimentón (es)"
+  },
+  "lemon": {
+   "n": "Lemons",
+   "loc": "llimona (ca) · limón (es)"
+  },
+  "sugar": {
+   "n": "Sugar"
+  },
+  "yeast": {
+   "n": "Dried yeast",
+   "loc": "llevat sec de forner (ca) · levadura seca de panadería (es)"
+  },
+  "milk": {
+   "n": "Milk"
+  },
+  "flour": {
+   "n": "Plain flour",
+   "loc": "farina de blat (ca) · harina de trigo (es)"
+  },
+  "icing-sugar": {
+   "n": "Icing sugar",
+   "loc": "sucre de llustre (ca) · azúcar glas (es)"
+  },
+  "vanilla": {
+   "n": "Vanilla extract",
+   "loc": "extracte de vainilla (ca) · extracto de vainilla (es)"
+  },
+  "cream-cheese": {
+   "n": "Cream cheese (block)",
+   "loc": "formatge cremós (ca) · queso crema (es)"
+  },
+  "dark-chocolate": {
+   "n": "Dark chocolate",
+   "loc": "xocolata negra per a postres (ca) · chocolate para postres (es)"
+  },
+  "instant-coffee": {
+   "n": "Instant coffee",
+   "loc": "cafè soluble (ca) · café soluble (es)"
+  },
+  "rum": {
+   "n": "Rum",
+   "loc": "rom (ca) · ron (es)"
+  },
+  "maria-biscuits": {
+   "n": "Maria biscuits",
+   "loc": "galetes Maria (ca) · galletas María (es)"
+  },
+  "cocoa-powder": {
+   "n": "Unsweetened cocoa powder",
+   "loc": "cacau pur en pols (ca) · cacao puro en polvo (es)"
+  },
+  "obleas": {
+   "n": "Empanadilla wrappers (obleas)",
+   "loc": "obleas per a empanadilles (ca) · obleas para empanadillas (es)"
+  },
+  "bay-leaf": {
+   "n": "Bay leaf",
+   "loc": "llorer (ca) · laurel (es)"
+  },
+  "spring-onion": {
+   "n": "Spring onion",
+   "loc": "ceba tendra (ca) · cebolleta (es)"
+  },
+  "mahon-cheese": {
+   "n": "Cured Mahón cheese",
+   "loc": "formatge de Maó curat (ca) · queso de Mahón curado (es)"
+  },
+  "shortcrust": {
+   "n": "Shortcrust pastry (ready-rolled)",
+   "loc": "massa brisa (ca) · masa quebrada o brisa (es)"
+  },
+  "grated-cheese": {
+   "n": "Grated cheese",
+   "loc": "formatge ratllat (ca) · queso rallado (es)"
+  },
+  "espresso-coffee": {
+   "n": "Ground coffee for espresso",
+   "loc": "cafè molt per a espresso (ca) · café molido para espresso (es)"
+  },
+  "yoghurt": {
+   "n": "Plain yoghurt with live cultures",
+   "loc": "iogurt natural (ca) · yogur natural (es)"
+  }
+ },
+ "basics": [
+  "oil",
+  "salt",
+  "pepper",
+  "water"
+ ],
+ "pantry": [
+  "rice",
+  "pasta",
+  "potatoes",
+  "frozen-spinach",
+  "frozen-peas",
+  "frozen-green-beans",
+  "pumpkin",
+  "chickpeas",
+  "tofu",
+  "corn",
+  "onion",
+  "garlic"
+ ],
+ "recipes": [
+  {
+   "id": "pumpkin-risotto",
+   "chapter": "rice",
+   "title": "Pumpkin Risotto",
+   "kicker": "Rice · no stirring under pressure",
+   "sources": [
     {
-      "id": "cinnamon-rolls",
-      "title": "Cinnamon Rolls",
-      "kicker": "Breakfast · yeasted · make-ahead",
-      "source": "Love and Lemons, adapted from Oh She Glows",
-      "sourceUrl": "https://www.loveandlemons.com/cinnamon-rolls/",
-      "baseYield": 12,
-      "yieldUnit": "rolls",
-      "meta": [
-        {
-          "label": "Hands on",
-          "value": "30 min"
-        },
-        {
-          "label": "Rising",
-          "value": "2 hours"
-        },
-        {
-          "label": "Bake",
-          "value": "25–30 min",
-          "airLabel": "Air fry",
-          "airValue": "10–22 min"
-        },
-        {
-          "label": "Tin",
-          "value": "20 × 28 cm"
-        }
-      ],
-      "readFirst": {
-        "lede": "Four things decide whether these work. Everything else is detail.",
-        "items": [
-          {
-            "t": "Weigh the flour",
-            "b": "345 g is the target. The dough will feel wetter than you expect — that is correct. Resist adding more than a dusting while kneading."
-          },
-          {
-            "t": "Watch the water",
-            "b": "40–46 °C for proofing. Hotter kills the yeast. If it doesn't foam in 5 minutes, throw it out and start again — nothing later can rescue it."
-          },
-          {
-            "t": "Both rises, in full",
-            "b": "One hour for the dough, one hour once shaped. The second rise is the one people skip and the one that makes them fluffy."
-          },
-          {
-            "t": "Ten minutes, then glaze",
-            "b": "Hotter and the glaze slides off. Cooler and it won't ooze. Ten minutes out of the oven is the window."
-          }
-        ]
-      },
-      "toppings": [
-        {
-          "id": "vanilla",
-          "label": "Vanilla glaze"
-        },
-        {
-          "id": "cream",
-          "label": "Cream cheese"
-        },
-        {
-          "id": "lemon",
-          "label": "Lemon glaze"
-        }
-      ],
-      "groups": [
-        {
-          "name": "Yeast starter",
-          "items": [
-            {
-              "q": 120,
-              "u": "ml",
-              "n": "Warm water",
-              "note": "40–46 °C",
-              "step": "d1"
-            },
-            {
-              "q": 7,
-              "u": "g",
-              "n": "Active dry or instant yeast",
-              "note": "1 sachet",
-              "step": "d1",
-              "flat": true
-            },
-            {
-              "q": 4,
-              "u": "g",
-              "n": "Caster sugar",
-              "note": "1 tsp",
-              "step": "d1",
-              "flat": true
-            }
-          ]
-        },
-        {
-          "name": "Dough",
-          "items": [
-            {
-              "q": 75,
-              "u": "g",
-              "n": "Butter, melted",
-              "step": "d2"
-            },
-            {
-              "q": 120,
-              "u": "ml",
-              "n": "Milk",
-              "note": "room temperature",
-              "step": "d2"
-            },
-            {
-              "q": 65,
-              "u": "g",
-              "n": "Caster sugar",
-              "step": "d2"
-            },
-            {
-              "q": 6,
-              "u": "g",
-              "n": "Fine sea salt",
-              "step": "d2",
-              "flat": true
-            },
-            {
-              "q": 345,
-              "u": "g",
-              "n": "Plain flour",
-              "note": "plus a dusting for kneading",
-              "step": "d3"
-            }
-          ]
-        },
-        {
-          "name": "Filling",
-          "items": [
-            {
-              "q": 110,
-              "u": "g",
-              "n": "Dark brown sugar",
-              "note": "packed",
-              "step": "f1"
-            },
-            {
-              "q": 12,
-              "u": "g",
-              "n": "Ground cinnamon",
-              "step": "f1",
-              "flat": true
-            },
-            {
-              "q": 30,
-              "u": "g",
-              "n": "Butter, melted",
-              "note": "for brushing the dough",
-              "step": "f3"
-            }
-          ]
-        },
-        {
-          "name": "Vanilla glaze",
-          "topping": "vanilla",
-          "items": [
-            {
-              "q": 180,
-              "u": "g",
-              "n": "Icing sugar",
-              "note": "sifted",
-              "step": "t1"
-            },
-            {
-              "q": 52,
-              "u": "ml",
-              "n": "Milk",
-              "note": "start with 45, loosen from there",
-              "step": "t1"
-            },
-            {
-              "q": 2.5,
-              "u": "ml",
-              "n": "Vanilla extract",
-              "note": "½ tsp",
-              "step": "t1",
-              "flat": true
-            }
-          ]
-        },
-        {
-          "name": "Cream cheese frosting",
-          "topping": "cream",
-          "items": [
-            {
-              "q": 225,
-              "u": "g",
-              "n": "Full-fat block cream cheese",
-              "note": "softened, not the tub kind",
-              "step": "t1"
-            },
-            {
-              "q": 55,
-              "u": "g",
-              "n": "Unsalted butter",
-              "note": "room temperature",
-              "step": "t1"
-            },
-            {
-              "q": 240,
-              "u": "g",
-              "n": "Icing sugar",
-              "note": "the original says 480 g — start here and taste up",
-              "step": "t1"
-            },
-            {
-              "q": 1.25,
-              "u": "ml",
-              "n": "Vanilla extract",
-              "note": "¼ tsp",
-              "step": "t1",
-              "flat": true
-            },
-            {
-              "q": 0,
-              "u": "",
-              "n": "Sea salt",
-              "note": "a pinch, to taste",
-              "step": "t1",
-              "flat": true
-            }
-          ]
-        },
-        {
-          "name": "Lemon glaze",
-          "topping": "lemon",
-          "items": [
-            {
-              "q": 120,
-              "u": "g",
-              "n": "Icing sugar",
-              "step": "t1"
-            },
-            {
-              "q": 37,
-              "u": "ml",
-              "n": "Fresh lemon juice",
-              "note": "start with 30, loosen from there",
-              "step": "t1"
-            }
-          ]
-        }
-      ],
-      "sections": [
-        {
-          "name": "Dough",
-          "steps": [
-            {
-              "id": "d1",
-              "t": "Stir the water, yeast and the teaspoon of sugar together in a small bowl. Leave 5 minutes, until foamy on top."
-            },
-            {
-              "id": "d2",
-              "t": "In a medium bowl, combine the melted butter, milk, sugar and salt. Stir in the yeast mixture."
-            },
-            {
-              "id": "d3",
-              "t": "Put the flour in a large bowl, pour in the wet mixture and stir until it comes together. It will be sticky."
-            },
-            {
-              "id": "d4",
-              "t": "Knead roughly in the bowl, then turn out onto a floured surface and knead 3–4 minutes until smooth. Shape into a ball."
-            },
-            {
-              "id": "d5",
-              "t": "Butter a large bowl, add the dough, cover, and leave somewhere warm until doubled — about 1 hour."
-            }
-          ]
-        },
-        {
-          "name": "Filling and shaping",
-          "steps": [
-            {
-              "id": "f1",
-              "t": "Mix the brown sugar and cinnamon together."
-            },
-            {
-              "id": "f2",
-              "t": "Knock back the dough and roll it out on a floured surface to roughly 50 × 35 cm."
-            },
-            {
-              "id": "f3",
-              "t": "Brush with the melted butter and scatter the cinnamon sugar over it, leaving a 1 cm border clear."
-            },
-            {
-              "id": "f4",
-              "t": "Starting from a short 35 cm edge, roll tightly into a log. Slice into 12 with a sharp knife."
-            },
-            {
-              "id": "f5",
-              "t": "Sit them cut-side up in the greased dish, cover, and rise 1 hour."
-            }
-          ]
-        },
-        {
-          "name": "Baking",
-          "steps": [
-            {
-              "id": "o1",
-              "m": "oven",
-              "t": "Heat the oven to 175 °C, or 160 °C fan."
-            },
-            {
-              "id": "a1",
-              "m": "air",
-              "t": "Preheat the air fryer to 160 °C. Line the basket with parchment.",
-              "table": [
-                [
-                  "Packed into a small tin",
-                  "18–22 min"
-                ],
-                [
-                  "Spaced apart, not touching",
-                  "10–14 min"
-                ],
-                [
-                  "Done when the centre reads",
-                  "88 °C"
-                ]
-              ]
-            },
-            {
-              "id": "t1",
-              "t": "Make the topping."
-            },
-            {
-              "id": "o2",
-              "m": "oven",
-              "t": "Uncover and bake 25–30 minutes, until lightly golden."
-            },
-            {
-              "id": "a2",
-              "m": "air",
-              "t": "Air fry in batches of 4–6, leaving space between the rolls. Lay parchment over the tops halfway if they colour fast — tuck it under, or it will lift into the element."
-            },
-            {
-              "id": "z1",
-              "t": "Cool for 10 minutes, then glaze and serve warm."
-            }
-          ]
-        }
-      ],
-      "toppingSteps": {
-        "vanilla": "Whisk the icing sugar, 45 ml of the milk and the vanilla until smooth. Loosen with the rest of the milk if it's too thick to pour.",
-        "cream": "Beat the cream cheese and butter until smooth, then beat in the icing sugar and vanilla. Add more sugar a spoonful at a time to stiffen. Salt to taste.",
-        "lemon": "Whisk the icing sugar with 30 ml of the lemon juice, adding more until it pours in a smooth ribbon."
-      },
-      "notes": [
-        {
-          "b": "Overnight",
-          "t": "Assemble to the end of shaping, cover tightly and refrigerate instead of the second rise. Next morning, stand at room temperature for an hour, then bake as written."
-        },
-        {
-          "b": "Air fryer batching",
-          "t": "Twelve rolls will not fit. Crowding is the main cause of doughy middles — air fryers heat from above, so rolls that touch look done outside and stay raw inside."
-        },
-        {
-          "b": "Storage",
-          "t": "Airtight at room temperature, 2 days. Or freeze wrapped, up to 3 months; thaw overnight and reheat covered at 175 °C, glazing after."
-        },
-        {
-          "b": "Dairy-free",
-          "t": "Almond milk for the milk, melted coconut oil for the butter. There are no eggs in this dough, so that's the whole swap."
-        },
-        {
-          "b": "On the flour weight",
-          "t": "345 g assumes 125 g per cup. Some bakers work to 120 g, which would put you at 330 g — worth trying if your dough runs slack."
-        },
-        {
-          "b": "On the frosting",
-          "t": "The cream cheese quantity here is already halved from the original. Several bakers found the full 480 g of icing sugar overwhelming. Taste before you add more."
-        }
-      ],
-      "log": []
+     "n": "Tasty Oven",
+     "url": "https://tastyoven.com/instant-pot-pumpkin-risotto"
+    },
+    {
+     "n": "Clodagh McKenna (hob method)",
+     "url": "https://www.clodaghmckenna.com/blog/pumpkin-risotto"
     }
-  ]
+   ],
+   "baseYield": 4,
+   "yieldUnit": "servings",
+   "kit": [
+    "pressure",
+    "saucepan"
+   ],
+   "methods": [
+    "pressure",
+    "saucepan"
+   ],
+   "defaultMethod": "pressure",
+   "mins": {
+    "pressure": 35,
+    "saucepan": 40
+   },
+   "variants": [
+    {
+     "id": "plain",
+     "label": "Pumpkin"
+    },
+    {
+     "id": "spinach",
+     "label": "Pumpkin + spinach"
+    }
+   ],
+   "defaultVariant": "plain",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "15 min"
+    },
+    {
+     "label": "Cook",
+     "value": "6 min at pressure",
+     "by": {
+      "saucepan": {
+       "value": "about 20 min, stirring"
+      }
+     }
+    },
+    {
+     "label": "Pot",
+     "value": "Below the ½ line",
+     "by": {
+      "saucepan": {
+       "label": "Stock",
+       "value": "Kept hot"
+      }
+     }
+    }
+   ],
+   "readFirst": {
+    "lede": "Three things decide whether this works.",
+    "items": [
+     {
+      "t": "Rice to liquid",
+      "b": "Under pressure: 400 g rice to 960 ml stock, the source's 2 : 1 by volume. Don't add extra liquid to be safe."
+     },
+     {
+      "t": "Six minutes, then release",
+      "b": "High pressure for 6 minutes, then quick-release straight away so the rice keeps a little bite."
+     },
+     {
+      "t": "Cut the pumpkin small",
+      "b": "1 cm cubes soften fully and break down into the rice when you stir."
+     }
+    ],
+    "first": "Done looks like: loose enough to settle slowly when you tilt the bowl, not a stiff mound. Too thick? A splash of hot water."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Peel the pumpkin and cut it into 1 cm cubes"
+    },
+    {
+     "id": "p2",
+     "t": "Finely dice the onion and mince the garlic"
+    },
+    {
+     "id": "p3",
+     "t": "Measure the dried herbs, salt and spices into one small bowl"
+    },
+    {
+     "id": "p4",
+     "t": "Make up the stock (hot, for the saucepan method)"
+    },
+    {
+     "id": "p5",
+     "t": "Grate the parmesan"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Base",
+     "items": [
+      {
+       "id": "oil",
+       "q": 30,
+       "u": "ml",
+       "n": "Olive oil",
+       "k": "oil",
+       "step": "b1",
+       "sp": "2 tbsp"
+      },
+      {
+       "id": "onion",
+       "q": 150,
+       "u": "g",
+       "n": "Onion",
+       "k": "onion",
+       "step": "b1",
+       "note": "red, finely diced",
+       "sp": "1 cup"
+      },
+      {
+       "id": "garlic",
+       "q": 4,
+       "u": "cloves",
+       "n": "Garlic",
+       "k": "garlic",
+       "step": "b2",
+       "note": "minced"
+      },
+      {
+       "id": "parsley",
+       "q": 1,
+       "u": "g",
+       "n": "Dried parsley",
+       "k": "dried-parsley",
+       "step": "b2",
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "thyme",
+       "q": 0.5,
+       "u": "g",
+       "n": "Dried thyme",
+       "k": "dried-thyme",
+       "step": "b2",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "salt",
+       "q": 4.5,
+       "u": "g",
+       "n": "Fine salt",
+       "k": "salt",
+       "step": "b2",
+       "sp": "¾ tsp",
+       "flat": true
+      },
+      {
+       "id": "pepper",
+       "q": 0.5,
+       "u": "g",
+       "n": "Black pepper",
+       "k": "pepper",
+       "step": "b2",
+       "sp": "¼ tsp",
+       "flat": true
+      },
+      {
+       "id": "nutmeg",
+       "q": 0,
+       "u": "",
+       "n": "Ground nutmeg",
+       "k": "nutmeg",
+       "step": "b2",
+       "note": "⅛ tsp",
+       "flat": true,
+       "opt": true
+      },
+      {
+       "id": "cinnamon",
+       "q": 0,
+       "u": "",
+       "n": "Ground cinnamon",
+       "k": "cinnamon",
+       "step": "b2",
+       "note": "a pinch",
+       "flat": true,
+       "opt": true
+      },
+      {
+       "id": "rice",
+       "q": 400,
+       "u": "g",
+       "n": "Risotto rice",
+       "k": "risotto-rice",
+       "step": "b3",
+       "note": "arborio or carnaroli",
+       "sp": "2 cups"
+      },
+      {
+       "id": "wine",
+       "q": 120,
+       "u": "ml",
+       "n": "Dry white wine",
+       "k": "white-wine",
+       "step": "b4",
+       "note": "or more stock",
+       "opt": true
+      }
+     ]
+    },
+    {
+     "name": "Cooking liquid",
+     "items": [
+      {
+       "id": "stock-p",
+       "q": 960,
+       "u": "ml",
+       "n": "Vegetable stock",
+       "k": "veg-stock",
+       "step": "c1",
+       "m": [
+        "pressure"
+       ],
+       "sp": "4 cups"
+      },
+      {
+       "id": "stock-s",
+       "q": 1300,
+       "u": "ml",
+       "n": "Vegetable stock, hot",
+       "k": "veg-stock",
+       "step": "c3",
+       "m": [
+        "saucepan"
+       ],
+       "note": "you may not need it all"
+      },
+      {
+       "id": "pumpkin-p",
+       "q": 200,
+       "u": "g",
+       "n": "Pumpkin",
+       "k": "pumpkin",
+       "step": "c1",
+       "m": [
+        "pressure"
+       ],
+       "note": "peeled, 1 cm cubes"
+      },
+      {
+       "id": "pumpkin-s",
+       "q": 200,
+       "u": "g",
+       "n": "Pumpkin",
+       "k": "pumpkin",
+       "step": "c3",
+       "m": [
+        "saucepan"
+       ],
+       "note": "peeled, 1 cm cubes"
+      }
+     ]
+    },
+    {
+     "name": "To finish",
+     "items": [
+      {
+       "id": "butter",
+       "q": 42,
+       "u": "g",
+       "n": "Butter",
+       "k": "butter",
+       "step": "f1",
+       "sp": "3 tbsp"
+      },
+      {
+       "id": "parmesan",
+       "q": 50,
+       "u": "g",
+       "n": "Parmesan",
+       "k": "parmesan",
+       "step": "f1",
+       "note": "finely grated",
+       "sp": "½ cup"
+      },
+      {
+       "id": "spinach",
+       "q": 150,
+       "u": "g",
+       "n": "Frozen spinach",
+       "k": "frozen-spinach",
+       "step": "f2",
+       "v": [
+        "spinach"
+       ]
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Start",
+     "steps": [
+      {
+       "id": "b1",
+       "t": "Heat [[oil]] olive oil (Sauté setting on the pressure cooker, medium heat in the saucepan). Cook [[onion]] onion for 3 minutes, stirring now and then.",
+       "timer": 180
+      },
+      {
+       "id": "b2",
+       "t": "Add [[garlic]] garlic, [[thyme]] thyme, [[parsley]] parsley, [[salt]] salt, [[pepper]] pepper, the nutmeg and the cinnamon. Cook 1 minute more."
+      },
+      {
+       "id": "b3",
+       "t": "Add [[rice]] rice and toast it for 2 minutes, stirring often.",
+       "timer": 120
+      },
+      {
+       "id": "b4",
+       "t": "Pour in [[wine]] wine and stir until it has evaporated, about 1 minute. No wine? Skip this step."
+      }
+     ]
+    },
+    {
+     "name": "Cook",
+     "steps": [
+      {
+       "id": "c1",
+       "t": "Switch off Sauté. Pour in [[stock-p]] stock, scraping up anything stuck to the bottom, then stir in [[pumpkin-p]] pumpkin.",
+       "m": "pressure"
+      },
+      {
+       "id": "c2",
+       "t": "Close the lid with the valve on Sealing. Cook on high pressure for 6 minutes, then quick-release the pressure as soon as it beeps.",
+       "m": "pressure",
+       "timer": 360
+      },
+      {
+       "id": "c3",
+       "t": "Stir in [[pumpkin-s]] pumpkin and a ladle of the hot stock. Keep it at a gentle simmer and stir until the stock is absorbed.",
+       "m": "saucepan"
+      },
+      {
+       "id": "c4",
+       "t": "Keep adding the stock a ladle at a time, stirring, and only add more once the last ladle has gone. The rice is cooked after about 15 minutes of adding stock: tender, with a slight bite.",
+       "m": "saucepan",
+       "timer": 900
+      }
+     ]
+    },
+    {
+     "name": "Finish",
+     "steps": [
+      {
+       "id": "f1",
+       "t": "Off the heat, stir in [[butter]] butter and [[parmesan]] parmesan. Loosen with a splash of hot water if it's stiff."
+      },
+      {
+       "id": "f2",
+       "t": "Stir in [[spinach]] spinach and leave it for about 5 minutes, until hot through.",
+       "v": [
+        "spinach"
+       ],
+       "timer": 300
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Pumpkin",
+     "t": "Tasty Oven uses 180 g pumpkin purée and says fresh pumpkin or squash pieces can go in at the same point. The 200 g of cubes is my adaptation, so log how it goes."
+    },
+    {
+     "b": "Hob method",
+     "t": "Follows Clodagh McKenna: hot stock a ladle at a time, rice cooked about 15 minutes after the stock starts. She uses 1 litre for 300 g rice, scaled here to 1.3 litres."
+    },
+    {
+     "b": "No wine",
+     "t": "Leave it out or replace it with more stock."
+    },
+    {
+     "b": "Spinach",
+     "t": "My adaptation, timed like the spinach in the red lentil dal: stirred in after cooking and left 5 minutes."
+    }
+   ],
+   "serve": "Straight away, with extra parmesan. It thickens as it sits.",
+   "keeps": "Fridge up to 7 days, or freeze up to 6 months (Tasty Oven).",
+   "leads": [
+    {
+     "to": "crispy-chickpeas",
+     "t": "Want crunch on top? Crispy chickpeas"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "tofu-fried-rice",
+   "chapter": "rice",
+   "title": "Tofu Fried Rice",
+   "kicker": "Rice · wok · uses yesterday's rice",
+   "sources": [
+    {
+     "n": "Kitchen Treaty",
+     "url": "https://www.kitchentreaty.com/12-minute-scrambled-tofu-fried-rice/"
+    },
+    {
+     "n": "Food Faith Fitness (egg)",
+     "url": "https://www.foodfaithfitness.com/tofu-fried-rice/"
+    }
+   ],
+   "baseYield": 2,
+   "yieldUnit": "large servings",
+   "kit": [
+    "wok"
+   ],
+   "methods": [
+    "wok"
+   ],
+   "defaultMethod": "wok",
+   "mins": 15,
+   "variants": [
+    {
+     "id": "scramble",
+     "label": "Tofu scramble"
+    },
+    {
+     "id": "egg",
+     "label": "Scramble + egg"
+    },
+    {
+     "id": "crispy",
+     "label": "Crispy tofu"
+    }
+   ],
+   "defaultVariant": "scramble",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "12 min"
+    },
+    {
+     "label": "Cook",
+     "value": "9 min"
+    },
+    {
+     "label": "Needs",
+     "value": "Cold cooked rice"
+    }
+   ],
+   "readFirst": {
+    "lede": "Fried rice is fast, so have everything ready before the wok heats.",
+    "items": [
+     {
+      "t": "Cold rice",
+      "b": "Day-old rice fries; fresh rice clumps. No leftovers? Spread fresh rice out and chill it for 20–30 minutes."
+     },
+     {
+      "t": "Peas and corn last",
+      "b": "They only need a minute to warm through."
+     },
+     {
+      "t": "Taste at the end",
+      "b": "Soy sauces vary in saltiness. Add the last spoonful only after tasting."
+     }
+    ],
+    "first": "Done looks like: every grain hot and separate, the rice sizzling in the wok."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Cook the rice the day before, or cool fresh rice and chill it 20–30 minutes"
+    },
+    {
+     "id": "p2",
+     "t": "Dice the onion; mince the garlic and ginger"
+    },
+    {
+     "id": "p3",
+     "t": "Drain the corn"
+    },
+    {
+     "id": "p4",
+     "t": "Crumble the tofu",
+     "v": [
+      "scramble",
+      "egg"
+     ]
+    },
+    {
+     "id": "p5",
+     "t": "Make the crispy tofu first (recipe 07)",
+     "v": [
+      "crispy"
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "name": "Tofu",
+     "items": [
+      {
+       "id": "tofu",
+       "q": 200,
+       "u": "g",
+       "n": "Extra-firm tofu",
+       "k": "tofu",
+       "step": "w1",
+       "v": [
+        "scramble",
+        "egg"
+       ],
+       "note": "half a block"
+      },
+      {
+       "id": "crispy",
+       "q": 200,
+       "u": "g",
+       "n": "Crispy air-fryer tofu",
+       "k": "tofu",
+       "step": "w7",
+       "v": [
+        "crispy"
+       ],
+       "see": "crispy-tofu"
+      },
+      {
+       "id": "eggs",
+       "q": 2,
+       "u": "",
+       "n": "Eggs",
+       "k": "eggs",
+       "step": "w0",
+       "v": [
+        "egg"
+       ],
+       "note": "beaten"
+      }
+     ]
+    },
+    {
+     "name": "The wok",
+     "items": [
+      {
+       "id": "oil",
+       "q": 15,
+       "u": "ml",
+       "n": "Olive or other oil",
+       "k": "oil",
+       "step": "w2",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "onion",
+       "q": 75,
+       "u": "g",
+       "n": "Onion",
+       "k": "onion",
+       "step": "w2",
+       "note": "finely diced",
+       "sp": "½ cup"
+      },
+      {
+       "id": "garlic",
+       "q": 1,
+       "u": "clove",
+       "n": "Garlic",
+       "k": "garlic",
+       "step": "w2",
+       "note": "minced"
+      },
+      {
+       "id": "sesame1",
+       "q": 15,
+       "u": "ml",
+       "n": "Toasted sesame oil",
+       "k": "sesame-oil",
+       "step": [
+        "w3",
+        "w3c"
+       ],
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "ginger",
+       "q": 6,
+       "u": "g",
+       "n": "Fresh ginger",
+       "k": "ginger",
+       "step": [
+        "w3",
+        "w3c"
+       ],
+       "note": "peeled and minced",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "paprika",
+       "q": 1,
+       "u": "g",
+       "n": "Smoked paprika",
+       "k": "smoked-paprika",
+       "step": [
+        "w3",
+        "w3c"
+       ],
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "turmeric",
+       "q": 0.75,
+       "u": "g",
+       "n": "Ground turmeric",
+       "k": "turmeric",
+       "step": [
+        "w3",
+        "w3c"
+       ],
+       "sp": "¼ tsp",
+       "flat": true
+      },
+      {
+       "id": "sesame2",
+       "q": 15,
+       "u": "ml",
+       "n": "Toasted sesame oil",
+       "k": "sesame-oil",
+       "step": "w4",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "rice",
+       "q": 480,
+       "u": "g",
+       "n": "Cooked rice, cold",
+       "k": "rice",
+       "step": "w4",
+       "note": "brown or white; about 160 g uncooked",
+       "sp": "3 cups"
+      },
+      {
+       "id": "corn",
+       "q": 140,
+       "u": "g",
+       "n": "Sweetcorn",
+       "k": "corn",
+       "step": "w5",
+       "note": "tinned and drained, or frozen",
+       "sp": "1 cup"
+      },
+      {
+       "id": "peas",
+       "q": 140,
+       "u": "g",
+       "n": "Frozen peas",
+       "k": "frozen-peas",
+       "step": "w5",
+       "sp": "1 cup"
+      },
+      {
+       "id": "soy",
+       "q": 30,
+       "u": "ml",
+       "n": "Soy sauce or tamari",
+       "k": "soy-sauce",
+       "step": "w5",
+       "note": "2–3 tbsp: taste and add more"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Cook",
+     "steps": [
+      {
+       "id": "w0",
+       "t": "Heat a little of the oil in the wok and scramble [[eggs]] eggs until just set. Tip onto a plate.",
+       "v": [
+        "egg"
+       ]
+      },
+      {
+       "id": "w1",
+       "t": "Crumble [[tofu]] tofu with a fork or potato masher.",
+       "v": [
+        "scramble",
+        "egg"
+       ]
+      },
+      {
+       "id": "w2",
+       "t": "Heat [[oil]] oil in the wok over medium heat. Cook [[onion]] onion for about 3 minutes until soft, then add [[garlic]] garlic and stir for 1 minute.",
+       "timer": 180
+      },
+      {
+       "id": "w3",
+       "t": "Add [[sesame1]] sesame oil, [[ginger]] ginger, [[paprika]] smoked paprika, [[turmeric]] turmeric and the crumbled tofu. Cook about 2 minutes, stirring, until evenly coloured.",
+       "v": [
+        "scramble",
+        "egg"
+       ],
+       "timer": 120
+      },
+      {
+       "id": "w3c",
+       "t": "Add [[sesame1]] sesame oil, [[ginger]] ginger, [[paprika]] smoked paprika and [[turmeric]] turmeric. Stir for 30 seconds.",
+       "v": [
+        "crispy"
+       ]
+      },
+      {
+       "id": "w4",
+       "t": "Turn the heat up to medium-high. Add [[sesame2]] sesame oil and [[rice]] rice. Stir often for about 2 minutes, until the rice sizzles and is hot through.",
+       "timer": 120
+      },
+      {
+       "id": "w5",
+       "t": "Stir in [[corn]] corn, [[peas]] peas and [[soy]] soy sauce. Cook about 1 minute more."
+      },
+      {
+       "id": "w6",
+       "t": "Fold the egg back in.",
+       "v": [
+        "egg"
+       ]
+      },
+      {
+       "id": "w7",
+       "t": "Off the heat, fold in [[crispy]] crispy tofu so it stays crisp.",
+       "v": [
+        "crispy"
+       ]
+      },
+      {
+       "id": "w8",
+       "t": "Taste and add more soy sauce if it needs it."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Egg version",
+     "t": "From Food Faith Fitness: scramble the eggs first and return them at the end."
+    },
+    {
+     "b": "Crispy version",
+     "t": "Kitchen Treaty suggests serving it with air-fried tofu. Folding it in off the heat is my adaptation."
+    },
+    {
+     "b": "More veg",
+     "t": "Finely chopped carrot, pepper, broccoli, mushrooms or cabbage can be cooked with the onion."
+    }
+   ],
+   "serve": "Sriracha or chilli crisp on top.",
+   "keeps": "Fridge up to 4 days. Reheat in the wok with a splash of water.",
+   "leads": [
+    {
+     "to": "crispy-tofu",
+     "t": "Want it crunchier? Crispy air-fryer tofu"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "red-lentil-dal",
+   "chapter": "rice",
+   "title": "Red Lentil Dal",
+   "kicker": "Rice · pressure cooker · one pot",
+   "sources": [
+    {
+     "n": "Piping Pot Curry",
+     "url": "https://pipingpotcurry.com/red-lentil-masoor-dal-instant-pot/"
+    }
+   ],
+   "baseYield": 4,
+   "yieldUnit": "servings",
+   "kit": [
+    "pressure",
+    "saucepan"
+   ],
+   "methods": [
+    "pressure",
+    "saucepan"
+   ],
+   "defaultMethod": "pressure",
+   "mins": {
+    "pressure": 25,
+    "saucepan": 35
+   },
+   "variants": [
+    {
+     "id": "plain",
+     "label": "Plain"
+    },
+    {
+     "id": "pumpkin",
+     "label": "With pumpkin"
+    },
+    {
+     "id": "spinach",
+     "label": "With spinach"
+    }
+   ],
+   "defaultVariant": "plain",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "10 min"
+    },
+    {
+     "label": "Cook",
+     "value": "5 min + 5 min release",
+     "by": {
+      "saucepan": {
+       "value": "15–20 min simmer"
+      }
+     }
+    },
+    {
+     "label": "Pot",
+     "value": "Below the ½ line",
+     "by": {
+      "saucepan": {
+       "label": "Lid",
+       "value": "On"
+      }
+     }
+    }
+   ],
+   "readFirst": {
+    "lede": "One pot, three things to get right.",
+    "items": [
+     {
+      "t": "1 : 3 by volume",
+      "b": "190 g lentils to 720 ml water. Use 600 ml if you like it thicker."
+     },
+     {
+      "t": "Five and five",
+      "b": "5 minutes at high pressure, then 5 minutes of natural release before you open the valve."
+     },
+     {
+      "t": "Half full at most",
+      "b": "Lentils foam. Pressure-cooker manuals say never above the ½ line for lentils and rice."
+     }
+    ],
+    "first": "Done looks like: lentils fallen apart into a thick, pourable soup. Watery? Sauté it for 2–3 minutes more."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Rinse the lentils"
+    },
+    {
+     "id": "p2",
+     "t": "Dice the onion; grate the ginger and garlic"
+    },
+    {
+     "id": "p3",
+     "t": "Chop the tomatoes"
+    },
+    {
+     "id": "p4",
+     "t": "Measure the ground spices and salt into one small bowl"
+    },
+    {
+     "id": "p5",
+     "t": "Cut the pumpkin into 2 cm cubes",
+     "v": [
+      "pumpkin"
+     ]
+    },
+    {
+     "id": "p6",
+     "t": "Start the rice, if you're serving it"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Tempering",
+     "items": [
+      {
+       "id": "oil",
+       "q": 15,
+       "u": "ml",
+       "n": "Oil or ghee",
+       "k": "oil",
+       "step": "d1",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "cumin",
+       "q": 2,
+       "u": "g",
+       "n": "Cumin seeds",
+       "k": "cumin-seeds",
+       "step": "d1",
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "chilli",
+       "q": 1,
+       "u": "",
+       "n": "Green chilli",
+       "k": "green-chilli",
+       "step": "d2",
+       "note": "chopped",
+       "opt": true
+      },
+      {
+       "id": "onion",
+       "q": 75,
+       "u": "g",
+       "n": "Onion",
+       "k": "onion",
+       "step": "d2",
+       "note": "diced",
+       "sp": "½ cup"
+      },
+      {
+       "id": "ginger",
+       "q": 7,
+       "u": "g",
+       "n": "Fresh ginger",
+       "k": "ginger",
+       "step": "d2",
+       "note": "grated",
+       "sp": "½ tbsp"
+      },
+      {
+       "id": "garlic",
+       "q": 1.5,
+       "u": "cloves",
+       "n": "Garlic",
+       "k": "garlic",
+       "step": "d2",
+       "note": "minced",
+       "sp": "½ tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Spices",
+     "items": [
+      {
+       "id": "tomatoes",
+       "q": 180,
+       "u": "g",
+       "n": "Tomatoes",
+       "k": "tomatoes",
+       "step": "d3",
+       "note": "chopped, fresh or tinned",
+       "sp": "1 cup"
+      },
+      {
+       "id": "turmeric",
+       "q": 1.5,
+       "u": "g",
+       "n": "Ground turmeric",
+       "k": "turmeric",
+       "step": "d3",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "coriander",
+       "q": 1,
+       "u": "g",
+       "n": "Ground coriander",
+       "k": "ground-coriander",
+       "step": "d3",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "chillipowder",
+       "q": 1.3,
+       "u": "g",
+       "n": "Mild chilli powder",
+       "k": "chilli-powder",
+       "step": "d3",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "garam",
+       "q": 1,
+       "u": "g",
+       "n": "Garam masala",
+       "k": "garam-masala",
+       "step": "d3",
+       "sp": "½ tsp; optional",
+       "flat": true,
+       "opt": true
+      },
+      {
+       "id": "salt",
+       "q": 6,
+       "u": "g",
+       "n": "Salt",
+       "k": "salt",
+       "step": "d3",
+       "sp": "1 tsp",
+       "flat": true
+      }
+     ]
+    },
+    {
+     "name": "Dal",
+     "items": [
+      {
+       "id": "lentils",
+       "q": 190,
+       "u": "g",
+       "n": "Red lentils",
+       "k": "red-lentils",
+       "step": "d4",
+       "note": "rinsed",
+       "sp": "1 cup"
+      },
+      {
+       "id": "water",
+       "q": 720,
+       "u": "ml",
+       "n": "Water",
+       "k": "water",
+       "step": "d4",
+       "note": "600 ml for a thicker dal",
+       "sp": "3 cups"
+      },
+      {
+       "id": "pumpkin",
+       "q": 200,
+       "u": "g",
+       "n": "Pumpkin",
+       "k": "pumpkin",
+       "step": "d5",
+       "v": [
+        "pumpkin"
+       ],
+       "note": "peeled, 2 cm cubes"
+      },
+      {
+       "id": "spinach",
+       "q": 150,
+       "u": "g",
+       "n": "Frozen spinach",
+       "k": "frozen-spinach",
+       "step": "f1",
+       "v": [
+        "spinach"
+       ]
+      },
+      {
+       "id": "lime",
+       "q": 15,
+       "u": "ml",
+       "n": "Lime juice",
+       "k": "lime",
+       "step": "f2",
+       "note": "lemon works",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "cilantro",
+       "q": 0,
+       "u": "",
+       "n": "Fresh coriander",
+       "k": "fresh-coriander",
+       "step": "f2",
+       "note": "to garnish",
+       "opt": true
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Start",
+     "steps": [
+      {
+       "id": "d1",
+       "t": "Heat [[oil]] oil (Sauté setting, or medium heat in the saucepan). Add [[cumin]] cumin seeds and let them sizzle for 30 seconds."
+      },
+      {
+       "id": "d2",
+       "t": "Add the chilli, [[onion]] onion, [[ginger]] ginger and [[garlic]] garlic. Sauté 3 minutes, stirring often, until the onion turns golden.",
+       "timer": 180
+      },
+      {
+       "id": "d3",
+       "t": "Add [[tomatoes]] tomatoes and the spices: [[turmeric]] turmeric, [[coriander]] coriander, [[chillipowder]] chilli powder, [[garam]] garam masala and [[salt]] salt. Sauté 2 minutes more.",
+       "timer": 120
+      },
+      {
+       "id": "d4",
+       "t": "Add [[lentils]] lentils and [[water]] water and stir well."
+      },
+      {
+       "id": "d5",
+       "t": "Add [[pumpkin]] pumpkin now, so it cooks with the lentils.",
+       "v": [
+        "pumpkin"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Cook",
+     "steps": [
+      {
+       "id": "k1",
+       "t": "Cancel Sauté. Close the lid with the valve on Sealing and cook on high pressure for 5 minutes.",
+       "m": "pressure",
+       "timer": 300
+      },
+      {
+       "id": "k2",
+       "t": "Let the pressure release naturally for 5 minutes, then release the rest by hand.",
+       "m": "pressure",
+       "timer": 300
+      },
+      {
+       "id": "k3",
+       "t": "Bring to the boil, lower the heat, cover and simmer until the lentils are soft, about 15–20 minutes.",
+       "m": "saucepan",
+       "timer": 1200
+      }
+     ]
+    },
+    {
+     "name": "Finish",
+     "steps": [
+      {
+       "id": "f1",
+       "t": "Stir in [[spinach]] spinach and leave for about 5 minutes, until tender.",
+       "v": [
+        "spinach"
+       ],
+       "timer": 300
+      },
+      {
+       "id": "f2",
+       "t": "Stir in [[lime]] lime juice and scatter over the coriander."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Pumpkin and spinach",
+     "t": "The source says to cook pumpkin with the lentils and to stir greens in after cooking, but gives no amounts. The 200 g and 150 g here are my adaptation."
+    },
+    {
+     "b": "Creamier",
+     "t": "Use half coconut milk and half water."
+    },
+    {
+     "b": "Tempering to finish",
+     "t": "Fry cumin seeds and sliced garlic in a little oil for 30–60 seconds until golden, add a pinch of chilli powder and pour over the dal."
+    },
+    {
+     "b": "Less heat",
+     "t": "Leave out the green chilli and the chilli powder."
+    }
+   ],
+   "serve": "With basmati rice, roti or naan.",
+   "keeps": "Fridge up to 4 days (Clean Eating Kitchen). Loosen with water when reheating.",
+   "leads": [
+    {
+     "to": "tofu-fried-rice",
+     "t": "Made extra rice? Tomorrow's fried rice wants it cold"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "pasta-e-ceci",
+   "chapter": "pasta",
+   "title": "Pasta e Ceci",
+   "kicker": "Pasta · one pot · chickpeas",
+   "sources": [
+    {
+     "n": "Vegan Huggs",
+     "url": "https://veganhuggs.com/pasta-e-ceci/"
+    }
+   ],
+   "baseYield": 5,
+   "yieldUnit": "servings",
+   "kit": [
+    "saucepan"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 30,
+   "variants": [
+    {
+     "id": "spinach",
+     "label": "With spinach"
+    },
+    {
+     "id": "plain",
+     "label": "Without greens"
+    }
+   ],
+   "defaultVariant": "spinach",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "10 min"
+    },
+    {
+     "label": "Cook",
+     "value": "20 min"
+    },
+    {
+     "label": "Texture",
+     "value": "Thick stew"
+    }
+   ],
+   "readFirst": {
+    "lede": "A stew more than a soup, and it keeps thickening.",
+    "items": [
+     {
+      "t": "Blend a little",
+      "b": "Blending some chickpeas with stock is what makes it creamy. No stick blender? Mash them with a potato masher."
+     },
+     {
+      "t": "Stop early",
+      "b": "Take the pasta off 1–2 minutes short of al dente. It finishes cooking in the pot."
+     },
+     {
+      "t": "Adjust the liquid",
+      "b": "120–240 ml more stock for a soupier bowl; less for a thicker one."
+     }
+    ],
+    "first": "Done looks like: thick and stew-like, with enough glossy broth to coat the pasta."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Peel and halve the garlic lengthwise"
+    },
+    {
+     "id": "p2",
+     "t": "Drain and rinse the chickpeas; set 80 g aside for blending"
+    },
+    {
+     "id": "p3",
+     "t": "Open the stock and the tomato paste"
+    },
+    {
+     "id": "p4",
+     "t": "Weigh the pasta"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Base",
+     "items": [
+      {
+       "id": "oil",
+       "q": 60,
+       "u": "ml",
+       "n": "Extra virgin olive oil",
+       "k": "oil",
+       "step": "c1",
+       "sp": "4 tbsp"
+      },
+      {
+       "id": "garlic",
+       "q": 3,
+       "u": "cloves",
+       "n": "Garlic",
+       "k": "garlic",
+       "step": "c1",
+       "note": "2–3, halved lengthwise"
+      },
+      {
+       "id": "rosemary",
+       "q": 1,
+       "u": "sprig",
+       "n": "Fresh rosemary",
+       "k": "rosemary",
+       "step": "c1"
+      },
+      {
+       "id": "chilli",
+       "q": 0.5,
+       "u": "g",
+       "n": "Chilli flakes",
+       "k": "chilli-flakes",
+       "step": "c1",
+       "sp": "¼ tsp",
+       "flat": true,
+       "opt": true
+      },
+      {
+       "id": "paste",
+       "q": 32,
+       "u": "g",
+       "n": "Tomato paste",
+       "k": "tomato-paste",
+       "step": "c2",
+       "sp": "2 tbsp"
+      },
+      {
+       "id": "wine",
+       "q": 120,
+       "u": "ml",
+       "n": "Dry white wine",
+       "k": "white-wine",
+       "step": "c3",
+       "opt": true,
+       "note": "or 1–2 tbsp white wine vinegar + 60 ml water",
+       "sp": "½ cup"
+      }
+     ]
+    },
+    {
+     "name": "Pot",
+     "items": [
+      {
+       "id": "chick-blend",
+       "q": 80,
+       "u": "g",
+       "n": "Cooked chickpeas, for blending",
+       "k": "chickpeas",
+       "step": "c4",
+       "sp": "½ cup"
+      },
+      {
+       "id": "stock1",
+       "q": 240,
+       "u": "ml",
+       "n": "Vegetable stock",
+       "k": "veg-stock",
+       "step": "c4",
+       "sp": "1 cup"
+      },
+      {
+       "id": "chick-rest",
+       "q": 420,
+       "u": "g",
+       "n": "Cooked chickpeas",
+       "k": "chickpeas",
+       "step": "c4",
+       "note": "the rest of 2 tins, drained"
+      },
+      {
+       "id": "stock2",
+       "q": 720,
+       "u": "ml",
+       "n": "Vegetable stock",
+       "k": "veg-stock",
+       "step": "c4",
+       "note": "plus more if needed",
+       "sp": "3 cups"
+      },
+      {
+       "id": "pasta",
+       "q": 225,
+       "u": "g",
+       "n": "Ditalini",
+       "k": "pasta",
+       "step": "c5",
+       "note": "or small shells or macaroni"
+      },
+      {
+       "id": "spinach",
+       "q": 60,
+       "u": "g",
+       "n": "Spinach",
+       "k": "frozen-spinach",
+       "step": "c6",
+       "v": [
+        "spinach"
+       ],
+       "note": "about 3 frozen portions, or 2 handfuls fresh"
+      }
+     ]
+    },
+    {
+     "name": "To serve",
+     "items": [
+      {
+       "id": "parmesan",
+       "q": 0,
+       "u": "",
+       "n": "Parmesan",
+       "k": "parmesan",
+       "step": "c7",
+       "note": "to serve",
+       "opt": true
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Cook",
+     "steps": [
+      {
+       "id": "c1",
+       "t": "Heat [[oil]] olive oil in the saucepan over medium heat. When it shimmers, add [[garlic]] garlic, the rosemary and [[chilli]] chilli flakes. Cook 3–4 minutes until the garlic is lightly golden; lower the heat if it browns too fast.",
+       "timer": 210
+      },
+      {
+       "id": "c2",
+       "t": "Add [[paste]] tomato paste and cook 2–3 minutes, stirring often, until it darkens.",
+       "timer": 150
+      },
+      {
+       "id": "c3",
+       "t": "Add [[wine]] wine and simmer 2–3 minutes, until slightly reduced and the wine and oil no longer look separate.",
+       "timer": 150
+      },
+      {
+       "id": "c4",
+       "t": "Off the heat, remove the rosemary. Add [[chick-blend]] chickpeas and [[stock1]] stock and blend until smooth. Then add [[chick-rest]] chickpeas and [[stock2]] stock and return to the heat."
+      },
+      {
+       "id": "c5",
+       "t": "Bring to the boil, add [[pasta]] pasta and stir. Simmer, stirring every few minutes, until the pasta is 1–2 minutes short of al dente."
+      },
+      {
+       "id": "c6",
+       "t": "Stir in [[spinach]] spinach and let it wilt for 1–2 minutes. Frozen spinach can go straight in.",
+       "v": [
+        "spinach"
+       ],
+       "timer": 120
+      },
+      {
+       "id": "c7",
+       "t": "Season with salt and pepper. Serve with a drizzle of olive oil and the parmesan."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "In the source",
+     "t": "The ingredient list sets aside ⅓ cup of chickpeas, the method blends ½ cup. This page uses ½ cup (80 g)."
+    },
+    {
+     "b": "No cheese",
+     "t": "Nutritional yeast, or breadcrumbs toasted with salt and olive oil."
+    },
+    {
+     "b": "Brighter",
+     "t": "A squeeze of lemon juice or some lemon zest at the end."
+    }
+   ],
+   "serve": "A drizzle of olive oil, parmesan and parsley.",
+   "keeps": "Thickens as it rests. Loosen leftovers with a splash of stock.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "pesto-pasta",
+   "chapter": "pasta",
+   "title": "Pasta with Pesto, Potatoes and Green Beans",
+   "kicker": "Pasta · Ligurian · one pan",
+   "sources": [
+    {
+     "n": "Recipes from Italy",
+     "url": "https://www.recipesfromitaly.com/trenette-al-pesto-recipe/"
+    }
+   ],
+   "baseYield": 4,
+   "yieldUnit": "servings",
+   "kit": [
+    "saucepan"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 25,
+   "variants": [
+    {
+     "id": "jar",
+     "label": "Jar of pesto"
+    },
+    {
+     "id": "home",
+     "label": "Homemade pesto"
+    }
+   ],
+   "defaultVariant": "jar",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "10 min"
+    },
+    {
+     "label": "Cook",
+     "value": "15 min"
+    },
+    {
+     "label": "Pan",
+     "value": "One, large"
+    }
+   ],
+   "readFirst": {
+    "lede": "One pan, three staggered starts.",
+    "items": [
+     {
+      "t": "Staggered timing",
+      "b": "Beans first, potatoes 3 minutes later, pasta 3 minutes after that. They all finish together."
+     },
+     {
+      "t": "Never cook the pesto",
+      "b": "Loosen it in a bowl with hot pasta water, off the heat."
+     },
+     {
+      "t": "Small, even cubes",
+      "b": "1.5 cm cubes go tender without falling apart, and their starch makes the sauce creamy."
+     }
+    ],
+    "first": "Done looks like: potatoes tender but whole, beans cooked but still firm, pasta glossy with pesto."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Peel the potatoes and cut them into 1.5 cm cubes"
+    },
+    {
+     "id": "p2",
+     "t": "Trim the green beans; halve long ones"
+    },
+    {
+     "id": "p3",
+     "t": "Put the pesto in a large bowl",
+     "v": [
+      "jar"
+     ]
+    },
+    {
+     "id": "p4",
+     "t": "Wash and dry the basil; grate the cheeses",
+     "v": [
+      "home"
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "name": "Pan",
+     "items": [
+      {
+       "id": "beans",
+       "q": 120,
+       "u": "g",
+       "n": "Green beans",
+       "k": "frozen-green-beans",
+       "step": "b1",
+       "note": "frozen work: keep an eye on the time"
+      },
+      {
+       "id": "potatoes",
+       "q": 300,
+       "u": "g",
+       "n": "Potatoes",
+       "k": "potatoes",
+       "step": "b2",
+       "note": "2 medium, 1.5 cm cubes"
+      },
+      {
+       "id": "pasta",
+       "q": 340,
+       "u": "g",
+       "n": "Trenette or linguine",
+       "k": "pasta",
+       "step": "b3",
+       "note": "any pasta works"
+      }
+     ]
+    },
+    {
+     "name": "Pesto",
+     "v": [
+      "jar"
+     ],
+     "items": [
+      {
+       "id": "jar",
+       "q": 190,
+       "u": "g",
+       "n": "Basil pesto",
+       "k": "pesto",
+       "step": "b4",
+       "note": "about one jar"
+      }
+     ]
+    },
+    {
+     "name": "Homemade pesto",
+     "v": [
+      "home"
+     ],
+     "items": [
+      {
+       "id": "basil",
+       "q": 35,
+       "u": "g",
+       "n": "Fresh basil leaves",
+       "k": "basil",
+       "step": "h1",
+       "note": "about 40–45 small leaves"
+      },
+      {
+       "id": "hgarlic",
+       "q": 1,
+       "u": "",
+       "n": "Small garlic clove",
+       "k": "garlic",
+       "step": "h2"
+      },
+      {
+       "id": "pine",
+       "q": 10,
+       "u": "g",
+       "n": "Pine nuts",
+       "k": "pine-nuts",
+       "step": "h2",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "parm",
+       "q": 50,
+       "u": "g",
+       "n": "Parmesan",
+       "k": "parmesan",
+       "step": "h2",
+       "note": "finely grated"
+      },
+      {
+       "id": "pecorino",
+       "q": 20,
+       "u": "g",
+       "n": "Pecorino",
+       "k": "pecorino",
+       "step": "h2",
+       "note": "finely grated; or more parmesan"
+      },
+      {
+       "id": "hsalt",
+       "q": 0,
+       "u": "",
+       "n": "Coarse salt",
+       "k": "salt",
+       "step": "h2",
+       "note": "3–4 grains"
+      },
+      {
+       "id": "hoil",
+       "q": 80,
+       "u": "ml",
+       "n": "Extra virgin olive oil",
+       "k": "oil",
+       "step": "h3",
+       "note": "a mild one"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Pesto",
+     "steps": [
+      {
+       "id": "h1",
+       "t": "Rinse [[basil]] basil gently and dry it thoroughly.",
+       "v": [
+        "home"
+       ]
+      },
+      {
+       "id": "h2",
+       "t": "Pulse the basil with the garlic, [[pine]] pine nuts, [[parm]] parmesan, [[pecorino]] pecorino and the salt, just until they start to combine.",
+       "v": [
+        "home"
+       ]
+      },
+      {
+       "id": "h3",
+       "t": "Add [[hoil]] olive oil gradually, pulsing a few seconds at a time, until creamy. Don't over-blend: the heat darkens the basil.",
+       "v": [
+        "home"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Pasta",
+     "steps": [
+      {
+       "id": "b1",
+       "t": "Bring a large pan of salted water to the boil. Add [[beans]] green beans and cook about 3 minutes.",
+       "timer": 180
+      },
+      {
+       "id": "b2",
+       "t": "Add [[potatoes]] potatoes to the same pan and cook 3 minutes more.",
+       "timer": 180
+      },
+      {
+       "id": "b3",
+       "t": "Add [[pasta]] pasta and cook until al dente, following the packet. Potatoes should end tender but whole, beans cooked but firm.",
+       "timer": 540
+      },
+      {
+       "id": "b4",
+       "t": "Meanwhile, put [[jar]] pesto in a large bowl and stir in about half a ladle of the hot pasta water until soft and slightly fluid.",
+       "v": [
+        "jar"
+       ]
+      },
+      {
+       "id": "b4h",
+       "t": "Meanwhile, put the homemade pesto in a large bowl and stir in about half a ladle of the hot pasta water until soft and slightly fluid.",
+       "v": [
+        "home"
+       ]
+      },
+      {
+       "id": "b5",
+       "t": "Drain the pasta, potatoes and beans, tip them into the bowl and toss gently. Too thick? Hot pasta water a spoonful at a time. Serve at once."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Timing",
+     "t": "With trenette (9 minutes) the beans cook about 15 minutes in all and the potatoes about 12. Shift the pasta in earlier or later to match its packet time."
+    },
+    {
+     "b": "Storing pesto",
+     "t": "Homemade pesto keeps in a small jar in the fridge under a thin layer of olive oil."
+    }
+   ],
+   "serve": "Straight away, while it's hot and creamy.",
+   "keeps": "Best eaten at once.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "pasta-e-piselli",
+   "chapter": "pasta",
+   "title": "Pasta e Piselli",
+   "kicker": "Pasta · peas · four ingredients",
+   "sources": [
+    {
+     "n": "This Italian Kitchen",
+     "url": "https://thisitaliankitchen.com/pasta-e-piselli"
+    },
+    {
+     "n": "Rachna Cooks (air-fryer pumpkin)",
+     "url": "https://rachnacooks.com/creamy-pumpkin-pasta-recipe/"
+    }
+   ],
+   "baseYield": 6,
+   "yieldUnit": "servings",
+   "kit": [
+    "saucepan",
+    "wok"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 20,
+   "variants": [
+    {
+     "id": "peas",
+     "label": "Peas"
+    },
+    {
+     "id": "pumpkin",
+     "label": "Pumpkin (in season)"
+    }
+   ],
+   "defaultVariant": "peas",
+   "variantKit": {
+    "pumpkin": [
+     "air"
+    ]
+   },
+   "variantMins": {
+    "pumpkin": 40
+   },
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "15 min"
+    },
+    {
+     "label": "Cook",
+     "value": "15 min"
+    },
+    {
+     "label": "Needs",
+     "value": "A blender"
+    }
+   ],
+   "readFirst": {
+    "lede": "Four ingredients, so the pasta water matters.",
+    "items": [
+     {
+      "t": "Keep the water",
+      "b": "Save 480 ml of pasta water before draining. It's half the sauce."
+     },
+     {
+      "t": "Blend half",
+      "b": "Blending half the peas makes it creamy; the rest stay whole."
+     },
+     {
+      "t": "Soupy or thick",
+      "b": "Both are right. Adjust with more water."
+     }
+    ],
+    "first": "Done looks like: a green, glossy sauce clinging to small pasta shapes."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Dice the onion"
+    },
+    {
+     "id": "p2",
+     "t": "Weigh the pasta and the peas"
+    },
+    {
+     "id": "p3",
+     "t": "Set up the blender or stick blender"
+    },
+    {
+     "id": "p4",
+     "t": "Cut the pumpkin into wedges",
+     "v": [
+      "pumpkin"
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "name": "Pumpkin",
+     "v": [
+      "pumpkin"
+     ],
+     "items": [
+      {
+       "id": "pumpkin",
+       "q": 300,
+       "u": "g",
+       "n": "Pumpkin",
+       "k": "pumpkin",
+       "step": "q0",
+       "note": "in wedges, skin on"
+      },
+      {
+       "id": "poil",
+       "q": 15,
+       "u": "ml",
+       "n": "Olive oil",
+       "k": "oil",
+       "step": "q0",
+       "sp": "1 tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Pasta",
+     "items": [
+      {
+       "id": "pasta",
+       "q": 450,
+       "u": "g",
+       "n": "Small pasta",
+       "k": "pasta",
+       "step": "q1",
+       "note": "shells, ditalini or macaroni"
+      },
+      {
+       "id": "water",
+       "q": 480,
+       "u": "ml",
+       "n": "Pasta cooking water",
+       "k": "water",
+       "step": "q1",
+       "note": "kept back before draining",
+       "sp": "2 cups"
+      }
+     ]
+    },
+    {
+     "name": "Sauce",
+     "items": [
+      {
+       "id": "oil",
+       "q": 15,
+       "u": "ml",
+       "n": "Olive oil",
+       "k": "oil",
+       "step": [
+        "q2",
+        "q2p"
+       ],
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "onion",
+       "q": 150,
+       "u": "g",
+       "n": "Onion",
+       "k": "onion",
+       "step": [
+        "q2",
+        "q2p"
+       ],
+       "note": "1 medium, diced"
+      },
+      {
+       "id": "peas-whole",
+       "q": 225,
+       "u": "g",
+       "n": "Frozen peas",
+       "k": "frozen-peas",
+       "step": [
+        "q2",
+        "q2p"
+       ],
+       "note": "to stay whole"
+      },
+      {
+       "id": "peas-blend",
+       "q": 225,
+       "u": "g",
+       "n": "Frozen peas",
+       "k": "frozen-peas",
+       "step": "q2",
+       "v": [
+        "peas"
+       ],
+       "note": "to blend"
+      },
+      {
+       "id": "salt",
+       "q": 0,
+       "u": "",
+       "n": "Salt",
+       "k": "salt",
+       "step": [
+        "q3",
+        "q3p"
+       ],
+       "note": "about 1 tsp, to taste"
+      },
+      {
+       "id": "pepper",
+       "q": 1,
+       "u": "g",
+       "n": "Black pepper",
+       "k": "pepper",
+       "step": [
+        "q3",
+        "q3p"
+       ],
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "parm",
+       "q": 50,
+       "u": "g",
+       "n": "Parmesan",
+       "k": "parmesan",
+       "step": "q4",
+       "note": "grated, plus extra to serve",
+       "sp": "½ cup"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Pumpkin",
+     "steps": [
+      {
+       "id": "q0",
+       "t": "Toss [[pumpkin]] pumpkin with [[poil]] oil. Preheat the air fryer to 200 °C for 5 minutes, then air fry 15–20 minutes until well roasted. Scrape the flesh from the skin.",
+       "v": [
+        "pumpkin"
+       ],
+       "timer": 1080
+      }
+     ]
+    },
+    {
+     "name": "Pasta and sauce",
+     "steps": [
+      {
+       "id": "q1",
+       "t": "Cook [[pasta]] pasta in plenty of salted water in the saucepan until al dente. Before draining, keep back [[water]] of the cooking water."
+      },
+      {
+       "id": "q2",
+       "t": "Meanwhile, heat [[oil]] oil in the wok over medium-high heat. Cook [[onion]] onion 3–4 minutes until soft and translucent. Add all the peas ([[peas-whole]] + [[peas-blend]]) with a splash of pasta water; cook 1–2 minutes until soft.",
+       "v": [
+        "peas"
+       ],
+       "timer": 240
+      },
+      {
+       "id": "q2p",
+       "t": "Meanwhile, heat [[oil]] oil in the wok over medium-high heat. Cook [[onion]] onion 3–4 minutes until soft and translucent. Add [[peas-whole]] peas with a splash of pasta water; cook 1–2 minutes until soft.",
+       "v": [
+        "pumpkin"
+       ],
+       "timer": 240
+      },
+      {
+       "id": "q3",
+       "t": "Scoop out half the peas and blend them with about 240 ml of the pasta water until smooth. Stir back in with the salt and [[pepper]] pepper.",
+       "v": [
+        "peas"
+       ]
+      },
+      {
+       "id": "q3p",
+       "t": "Blend the roasted pumpkin with about 240 ml of the pasta water until smooth. Stir it into the peas with the salt and [[pepper]] pepper.",
+       "v": [
+        "pumpkin"
+       ]
+      },
+      {
+       "id": "q4",
+       "t": "Add the pasta and [[parm]] parmesan and stir. Loosen with a splash of pasta water if it's thick. Serve at once with more cheese."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Pumpkin version",
+     "t": "My adaptation: Rachna Cooks' air-fryer roasted pumpkin (200 °C, 15–20 minutes) replaces the blended half of the peas. Untested. Log how it goes."
+    },
+    {
+     "b": "No blender",
+     "t": "A regular blender works too, with a little more water."
+    },
+    {
+     "b": "Add-ins",
+     "t": "Lemon juice or garlic in the sauce; basil, parsley or chilli flakes on top."
+    }
+   ],
+   "serve": "Straight away, with extra cheese.",
+   "keeps": "Fridge up to 3 days. Reheat with a splash of water and more cheese.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "crispy-tofu",
+   "chapter": "protein",
+   "title": "Crispy Air-Fryer Tofu",
+   "kicker": "Protein · air fryer · salt & pepper",
+   "sources": [
+    {
+     "n": "Omnivore's Cookbook",
+     "url": "https://omnivorescookbook.com/air-fryer-tofu/"
+    },
+    {
+     "n": "Rachel Cooks (storage)",
+     "url": "https://www.rachelcooks.com/air-fryer-tofu/"
+    }
+   ],
+   "baseYield": 4,
+   "yieldUnit": "servings",
+   "kit": [
+    "air"
+   ],
+   "methods": [
+    "air"
+   ],
+   "defaultMethod": "air",
+   "mins": 30,
+   "variants": [
+    {
+     "id": "sp",
+     "label": "Salt & pepper"
+    },
+    {
+     "id": "plain",
+     "label": "Plain, for bowls"
+    }
+   ],
+   "defaultVariant": "sp",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "10 min"
+    },
+    {
+     "label": "Air fry",
+     "value": "2 × 8–10 min at 200 °C"
+    },
+    {
+     "label": "Batches",
+     "value": "One layer each"
+    }
+   ],
+   "readFirst": {
+    "lede": "Crisp tofu comes down to dryness and timing.",
+    "items": [
+     {
+      "t": "Coat at the last minute",
+      "b": "Add the cornflour while the air fryer preheats. If it sits, it soaks up the marinade and turns pasty."
+     },
+     {
+      "t": "No dry patches",
+      "b": "Spray until no cornflour looks white. Dry spots stay powdery."
+     },
+     {
+      "t": "One layer",
+      "b": "Pieces must not overlap. A small basket means two batches."
+     }
+    ],
+    "first": "Done looks like: golden brown throughout, with some browned edges."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Pat the tofu dry and cut it into 1 cm cubes"
+    },
+    {
+     "id": "p2",
+     "t": "Mix the spice mix",
+     "v": [
+      "sp"
+     ]
+    },
+    {
+     "id": "p3",
+     "t": "Get the oil spray ready"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Marinade",
+     "items": [
+      {
+       "id": "gp",
+       "q": 3,
+       "u": "g",
+       "n": "Garlic powder",
+       "k": "garlic-powder",
+       "step": "t1",
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "gin",
+       "q": 1,
+       "u": "g",
+       "n": "Ground ginger",
+       "k": "ground-ginger",
+       "step": "t1",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "salt1",
+       "q": 3,
+       "u": "g",
+       "n": "Salt",
+       "k": "salt",
+       "step": "t1",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "tofu",
+       "q": 450,
+       "u": "g",
+       "n": "Firm tofu",
+       "k": "tofu",
+       "step": "t1",
+       "note": "1 cm cubes"
+      },
+      {
+       "id": "oil",
+       "q": 15,
+       "u": "ml",
+       "n": "Neutral oil",
+       "k": "oil",
+       "step": "t1",
+       "note": "the source uses peanut oil",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "sherry",
+       "q": 5,
+       "u": "ml",
+       "n": "Dry sherry or Shaoxing wine",
+       "k": "dry-sherry",
+       "step": "t1",
+       "sp": "1 tsp",
+       "opt": true
+      }
+     ]
+    },
+    {
+     "name": "Spice mix",
+     "v": [
+      "sp"
+     ],
+     "items": [
+      {
+       "id": "wp",
+       "q": 2,
+       "u": "g",
+       "n": "Ground white pepper",
+       "k": "white-pepper",
+       "step": "t2",
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "bs",
+       "q": 2,
+       "u": "g",
+       "n": "Brown sugar",
+       "k": "brown-sugar",
+       "step": "t2",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "salt2",
+       "q": 3,
+       "u": "g",
+       "n": "Salt",
+       "k": "salt",
+       "step": "t2",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "five",
+       "q": 0.3,
+       "u": "g",
+       "n": "Chinese five-spice",
+       "k": "five-spice",
+       "step": "t2",
+       "sp": "⅛ tsp",
+       "flat": true
+      }
+     ]
+    },
+    {
+     "name": "Coating",
+     "items": [
+      {
+       "id": "corn",
+       "q": 32,
+       "u": "g",
+       "n": "Cornflour",
+       "k": "cornflour",
+       "step": "t4",
+       "sp": "4 tbsp"
+      },
+      {
+       "id": "spray",
+       "q": 0,
+       "u": "",
+       "n": "Oil spray",
+       "k": "oil",
+       "step": "t5",
+       "note": "plenty"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Prepare",
+     "steps": [
+      {
+       "id": "t1",
+       "t": "Mix [[gp]] garlic powder, [[gin]] ginger and [[salt1]] salt in a large bowl. Pat [[tofu]] tofu dry, add it and mix gently. Stir in [[oil]] oil and [[sherry]] sherry and leave it while you do the rest."
+      },
+      {
+       "id": "t2",
+       "t": "Mix [[wp]] white pepper, [[five]] five-spice, [[bs]] brown sugar and [[salt2]] salt in a small bowl.",
+       "v": [
+        "sp"
+       ]
+      },
+      {
+       "id": "t3",
+       "t": "Preheat the air fryer to 200 °C for 10 minutes. Spray the basket with oil.",
+       "m": "air",
+       "timer": 600
+      },
+      {
+       "id": "t4",
+       "t": "Just before cooking, add [[corn]] cornflour a spoonful at a time, mixing gently until every piece has a thick, even coat."
+      }
+     ]
+    },
+    {
+     "name": "Air fry",
+     "steps": [
+      {
+       "id": "t5",
+       "t": "Lay the tofu in one layer, not overlapping. Spray generously so no cornflour looks dry. Cook 8–10 minutes, until light golden.",
+       "m": "air",
+       "timer": 540
+      },
+      {
+       "id": "t6",
+       "t": "Flip with tongs, spray again and cook 8–10 minutes more, until golden brown with browned edges.",
+       "m": "air",
+       "timer": 540
+      },
+      {
+       "id": "t7",
+       "t": "Tip into a bowl, sprinkle over about half the spice mix and toss gently. Add more to taste and serve the rest for dipping.",
+       "v": [
+        "sp"
+       ]
+      },
+      {
+       "id": "t7p",
+       "t": "Use straight away, or cool it for the fried rice and bowls.",
+       "v": [
+        "plain"
+       ]
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Don't overdo it",
+     "t": "Overcooked tofu turns tough and chewy (Rachel Cooks)."
+    },
+    {
+     "b": "Reheating",
+     "t": "A few minutes in the air fryer brings back the crunch. In a stir-fry, add it near the end."
+    },
+    {
+     "b": "Smaller block",
+     "t": "Keep the coating method the same; you may have spare cornflour."
+    }
+   ],
+   "serve": "With lemon wedges and mayonnaise, or in the fried rice and bowls.",
+   "keeps": "Fridge up to 5 days, or freeze up to 3 months (Rachel Cooks).",
+   "leads": [
+    {
+     "to": "tofu-fried-rice",
+     "t": "Use it in the fried rice"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "chickpea-curry",
+   "chapter": "protein",
+   "title": "Chickpea and Spinach Curry",
+   "kicker": "Protein · saucepan · 25 minutes",
+   "sources": [
+    {
+     "n": "Budget Bytes",
+     "url": "https://www.budgetbytes.com/curried-chickpeas-spinach/"
+    }
+   ],
+   "baseYield": 4,
+   "yieldUnit": "servings",
+   "kit": [
+    "saucepan"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 25,
+   "variants": [
+    {
+     "id": "tomato",
+     "label": "Tomato"
+    },
+    {
+     "id": "coconut",
+     "label": "Creamy coconut"
+    }
+   ],
+   "defaultVariant": "tomato",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "5 min"
+    },
+    {
+     "label": "Cook",
+     "value": "20 min"
+    },
+    {
+     "label": "Heat",
+     "value": "Mild"
+    }
+   ],
+   "readFirst": {
+    "lede": "Twenty minutes, mostly stirring.",
+    "items": [
+     {
+      "t": "Frozen spinach straight in",
+      "b": "No thawing and no water: it thaws in the pan. (With fresh spinach, add 60 ml water.)"
+     },
+     {
+      "t": "Cook the curry powder",
+      "b": "One minute in the oil before anything wet goes in."
+     },
+     {
+      "t": "Season at the end",
+      "b": "Mild as written. Add garlic, ginger or curry powder, or a little garam masala, cumin or turmeric."
+     }
+    ],
+    "first": "Done looks like: chickpeas hot through and tender, the sauce coating the spoon."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Dice the onion; mince the garlic; grate the ginger"
+    },
+    {
+     "id": "p2",
+     "t": "Drain and rinse the chickpeas"
+    },
+    {
+     "id": "p3",
+     "t": "Open the passata",
+     "v": [
+      "tomato"
+     ]
+    },
+    {
+     "id": "p4",
+     "t": "Shake and open the coconut milk",
+     "v": [
+      "coconut"
+     ]
+    },
+    {
+     "id": "p5",
+     "t": "Start the rice, if you're serving it"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Base",
+     "items": [
+      {
+       "id": "oil",
+       "q": 30,
+       "u": "ml",
+       "n": "Olive oil",
+       "k": "oil",
+       "step": "k1",
+       "sp": "2 tbsp"
+      },
+      {
+       "id": "onion",
+       "q": 150,
+       "u": "g",
+       "n": "Onion",
+       "k": "onion",
+       "step": "k1",
+       "note": "1, diced"
+      },
+      {
+       "id": "garlic",
+       "q": 2,
+       "u": "cloves",
+       "n": "Garlic",
+       "k": "garlic",
+       "step": "k1",
+       "note": "minced"
+      },
+      {
+       "id": "ginger",
+       "q": 10,
+       "u": "g",
+       "n": "Fresh ginger",
+       "k": "ginger",
+       "step": "k1",
+       "note": "a 2.5 cm piece, grated"
+      },
+      {
+       "id": "curry",
+       "q": 9,
+       "u": "g",
+       "n": "Curry powder",
+       "k": "curry-powder",
+       "step": "k2",
+       "note": "mild or hot",
+       "sp": "1½ tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Curry",
+     "items": [
+      {
+       "id": "spinach",
+       "q": 225,
+       "u": "g",
+       "n": "Frozen spinach",
+       "k": "frozen-spinach",
+       "step": "k3",
+       "note": "or fresh"
+      },
+      {
+       "id": "chickpeas",
+       "q": 500,
+       "u": "g",
+       "n": "Cooked chickpeas",
+       "k": "chickpeas",
+       "step": [
+        "k4",
+        "k4c"
+       ],
+       "note": "2 tins, drained and rinsed"
+      },
+      {
+       "id": "passata",
+       "q": 425,
+       "u": "g",
+       "n": "Passata",
+       "k": "passata",
+       "step": "k4",
+       "v": [
+        "tomato"
+       ],
+       "note": "or tinned chopped tomatoes"
+      },
+      {
+       "id": "coconut",
+       "q": 400,
+       "u": "ml",
+       "n": "Coconut milk",
+       "k": "coconut-milk",
+       "step": "k4c",
+       "v": [
+        "coconut"
+       ],
+       "note": "full-fat, from a tin"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Cook",
+     "steps": [
+      {
+       "id": "k1",
+       "t": "Heat [[oil]] oil in the saucepan over medium heat. Cook [[onion]] onion, [[garlic]] garlic and [[ginger]] ginger for 3–5 minutes, until the onion softens.",
+       "timer": 240
+      },
+      {
+       "id": "k2",
+       "t": "Add [[curry]] curry powder and cook 1 minute more.",
+       "timer": 60
+      },
+      {
+       "id": "k3",
+       "t": "Add [[spinach]] spinach and stir until thawed and warmed through."
+      },
+      {
+       "id": "k4",
+       "t": "Add [[chickpeas]] chickpeas and [[passata]] passata. Stir and heat through, about 5 minutes.",
+       "v": [
+        "tomato"
+       ],
+       "timer": 300
+      },
+      {
+       "id": "k4c",
+       "t": "Add [[chickpeas]] chickpeas and [[coconut]] coconut milk. Stir and heat through, about 5 minutes.",
+       "v": [
+        "coconut"
+       ],
+       "timer": 300
+      },
+      {
+       "id": "k5",
+       "t": "Taste. If the chickpeas are still firm, simmer a few minutes longer."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Coconut",
+     "t": "Budget Bytes' creamy version swaps the tomato for a tin of coconut milk. Use tinned, not the carton kind."
+    },
+    {
+     "b": "Half and half",
+     "t": "Or add the coconut milk and use only about 225 g passata."
+    }
+   ],
+   "serve": "Over rice, or with bread.",
+   "keeps": "Fridge 3–4 days, or freeze up to 3 months. Add a little water when reheating.",
+   "leads": [
+    {
+     "to": "tofu-fried-rice",
+     "t": "Made extra rice? Fried rice tomorrow"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "crispy-chickpeas",
+   "chapter": "protein",
+   "title": "Crispy Air-Fryer Chickpeas",
+   "kicker": "Protein · air fryer · snack or topping",
+   "sources": [
+    {
+     "n": "The Plant Based School",
+     "url": "https://theplantbasedschool.com/air-fryer-chickpeas/"
+    },
+    {
+     "n": "Feel Good Foodie (variations)",
+     "url": "https://feelgoodfoodie.net/recipe/air-fryer-chickpeas/"
+    }
+   ],
+   "baseYield": 2,
+   "yieldUnit": "servings",
+   "kit": [
+    "air"
+   ],
+   "methods": [
+    "air"
+   ],
+   "defaultMethod": "air",
+   "mins": 20,
+   "variants": [
+    {
+     "id": "smoky",
+     "label": "Paprika & garlic"
+    },
+    {
+     "id": "cumin",
+     "label": "Garlic & cumin"
+    },
+    {
+     "id": "lemon",
+     "label": "Parmesan & lemon"
+    }
+   ],
+   "defaultVariant": "smoky",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "5 min"
+    },
+    {
+     "label": "Air fry",
+     "value": "10–15 min at 200 °C"
+    },
+    {
+     "label": "Batches",
+     "value": "One layer each"
+    }
+   ],
+   "readFirst": {
+    "lede": "Dry chickpeas, one layer.",
+    "items": [
+     {
+      "t": "Dry them properly",
+      "b": "Pat them completely dry. Damp chickpeas steam and stay soft."
+     },
+     {
+      "t": "One layer, then shake",
+      "b": "Overcrowding is the main reason they stay soft. Shake every 4 minutes."
+     },
+     {
+      "t": "Judge them cooled",
+      "b": "They keep crisping as they cool, so taste one after a few minutes."
+     }
+    ],
+    "first": "Done looks like: deeply golden and crunchy right through once cooled."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Drain, rinse and pat the chickpeas dry"
+    },
+    {
+     "id": "p2",
+     "t": "Measure the seasoning into a bowl"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Chickpeas",
+     "items": [
+      {
+       "id": "chickpeas",
+       "q": 250,
+       "u": "g",
+       "n": "Cooked chickpeas",
+       "k": "chickpeas",
+       "step": "a2",
+       "note": "1 tin, drained",
+       "sp": "1½ cups"
+      },
+      {
+       "id": "oil",
+       "q": 10,
+       "u": "ml",
+       "n": "Extra virgin olive oil",
+       "k": "oil",
+       "step": "a3",
+       "sp": "2 tsp"
+      },
+      {
+       "id": "salt",
+       "q": 3,
+       "u": "g",
+       "n": "Salt",
+       "k": "salt",
+       "step": "a3",
+       "sp": "½ tsp",
+       "flat": true
+      },
+      {
+       "id": "pepper",
+       "q": 0.5,
+       "u": "g",
+       "n": "Black pepper",
+       "k": "pepper",
+       "step": "a3",
+       "sp": "¼ tsp",
+       "flat": true
+      }
+     ]
+    },
+    {
+     "name": "Seasoning",
+     "items": [
+      {
+       "id": "paprika",
+       "q": 2.5,
+       "u": "g",
+       "n": "Paprika",
+       "k": "paprika",
+       "step": "a5",
+       "v": [
+        "smoky"
+       ],
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "gp",
+       "q": 3,
+       "u": "g",
+       "n": "Garlic powder",
+       "k": "garlic-powder",
+       "step": "a5",
+       "v": [
+        "smoky"
+       ],
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "gp2",
+       "q": 1.5,
+       "u": "g",
+       "n": "Garlic powder",
+       "k": "garlic-powder",
+       "step": "a5c",
+       "v": [
+        "cumin"
+       ],
+       "sp": "½ tsp, to taste",
+       "flat": true
+      },
+      {
+       "id": "cumin",
+       "q": 1,
+       "u": "g",
+       "n": "Ground cumin",
+       "k": "ground-cumin",
+       "step": "a5c",
+       "v": [
+        "cumin"
+       ],
+       "sp": "½ tsp, to taste",
+       "flat": true
+      },
+      {
+       "id": "parm",
+       "q": 5,
+       "u": "g",
+       "n": "Parmesan",
+       "k": "parmesan",
+       "step": "a5l",
+       "v": [
+        "lemon"
+       ],
+       "note": "finely grated",
+       "sp": "1 tbsp"
+      },
+      {
+       "id": "zest",
+       "q": 1,
+       "u": "g",
+       "n": "Lemon zest",
+       "k": "lemon",
+       "step": "a5l",
+       "v": [
+        "lemon"
+       ],
+       "sp": "½ tsp",
+       "flat": true
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Air fry",
+     "steps": [
+      {
+       "id": "a1",
+       "t": "Preheat the air fryer to 200 °C for 3 minutes.",
+       "m": "air",
+       "timer": 180
+      },
+      {
+       "id": "a2",
+       "t": "Rinse [[chickpeas]] chickpeas and pat them completely dry with a towel. Loose skins can come off if you like."
+      },
+      {
+       "id": "a3",
+       "t": "Toss with [[oil]] olive oil, [[salt]] salt and [[pepper]] pepper."
+      },
+      {
+       "id": "a4",
+       "t": "Spread in one layer, in batches if the basket is small. Air fry 10–15 minutes, shaking every 4 minutes. Check at 10 minutes: times vary between models. Popping is normal.",
+       "m": "air",
+       "timer": 600
+      },
+      {
+       "id": "a5",
+       "t": "Tip into a bowl and toss with [[paprika]] paprika and [[gp]] garlic powder.",
+       "v": [
+        "smoky"
+       ]
+      },
+      {
+       "id": "a5c",
+       "t": "Tip into a bowl and toss with [[gp2]] garlic powder and [[cumin]] cumin.",
+       "v": [
+        "cumin"
+       ]
+      },
+      {
+       "id": "a5l",
+       "t": "Toss the warm chickpeas with [[parm]] parmesan and [[zest]] lemon zest. Zest, not juice, keeps them dry.",
+       "v": [
+        "lemon"
+       ]
+      },
+      {
+       "id": "a6",
+       "t": "Leave them to cool a little, uncovered. They crisp more as they cool."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Spices",
+     "t": "The Plant Based School tosses the spices on after cooking, 1–3 teaspoons to taste. Feel Good Foodie adds them before; either works."
+    },
+    {
+     "b": "Other blends",
+     "t": "Curry powder, chipotle, or ¼ tsp smoked paprika with the garlic."
+    }
+   ],
+   "serve": "As a snack, or on salads, soups, the risotto or the dal.",
+   "keeps": "An airtight jar at room temperature up to a week, but they soften by the next day. Best the day they're made.",
+   "leads": [
+    {
+     "to": "red-lentil-dal",
+     "t": "Scatter them over the dal"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "cinnamon-rolls",
+   "chapter": "sweet",
+   "title": "Cinnamon Rolls",
+   "kicker": "Sweet · yeasted · make-ahead",
+   "sources": [
+    {
+     "n": "Love and Lemons, adapted from Oh She Glows",
+     "url": "https://www.loveandlemons.com/cinnamon-rolls/"
+    }
+   ],
+   "baseYield": 12,
+   "yieldUnit": "rolls",
+   "kit": [
+    "air",
+    "oven"
+   ],
+   "methods": [
+    "air",
+    "oven"
+   ],
+   "defaultMethod": "air",
+   "mins": 180,
+   "variants": [
+    {
+     "id": "vanilla",
+     "label": "Vanilla glaze"
+    },
+    {
+     "id": "cream",
+     "label": "Cream cheese"
+    },
+    {
+     "id": "lemon",
+     "label": "Lemon glaze"
+    }
+   ],
+   "defaultVariant": "vanilla",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "30 min"
+    },
+    {
+     "label": "Rising",
+     "value": "2 hours"
+    },
+    {
+     "label": "Bake",
+     "value": "25–30 min",
+     "by": {
+      "air": {
+       "label": "Air fry",
+       "value": "10–22 min"
+      }
+     }
+    },
+    {
+     "label": "Tin",
+     "value": "20 × 28 cm"
+    }
+   ],
+   "readFirst": {
+    "lede": "Four things decide whether these work. Everything else is detail.",
+    "items": [
+     {
+      "t": "Weigh the flour",
+      "b": "345 g is the target. The dough will feel wetter than you expect — that is correct. Resist adding more than a dusting while kneading."
+     },
+     {
+      "t": "Watch the water",
+      "b": "40–46 °C for proofing. Hotter kills the yeast. If it doesn't foam in 5 minutes, throw it out and start again — nothing later can rescue it."
+     },
+     {
+      "t": "Both rises, in full",
+      "b": "One hour for the dough, one hour once shaped. The second rise is the one people skip and the one that makes them fluffy."
+     },
+     {
+      "t": "Ten minutes, then glaze",
+      "b": "Hotter and the glaze slides off. Cooler and it won't ooze. Ten minutes out of the oven is the window."
+     }
+    ],
+    "first": "Done when the centre reads 88 °C. In the oven, lightly golden on top."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Warm the water to 40–46 °C"
+    },
+    {
+     "id": "p2",
+     "t": "Melt the butter (75 g for the dough, 30 g for brushing)"
+    },
+    {
+     "id": "p3",
+     "t": "Bring the milk to room temperature"
+    },
+    {
+     "id": "p4",
+     "t": "Grease the dish, or line the air-fryer basket with parchment"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Yeast starter",
+     "items": [
+      {
+       "id": "i1",
+       "q": 120,
+       "u": "ml",
+       "n": "Warm water",
+       "k": "water",
+       "step": "d1",
+       "note": "40–46 °C"
+      },
+      {
+       "id": "i2",
+       "q": 7,
+       "u": "g",
+       "n": "Active dry or instant yeast",
+       "k": "yeast",
+       "step": "d1",
+       "sp": "1 sachet",
+       "flat": true
+      },
+      {
+       "id": "i3",
+       "q": 4,
+       "u": "g",
+       "n": "Caster sugar",
+       "k": "sugar",
+       "step": "d1",
+       "sp": "1 tsp",
+       "flat": true
+      }
+     ]
+    },
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "id": "i4",
+       "q": 75,
+       "u": "g",
+       "n": "Butter, melted",
+       "k": "butter",
+       "step": "d2"
+      },
+      {
+       "id": "i5",
+       "q": 120,
+       "u": "ml",
+       "n": "Milk",
+       "k": "milk",
+       "step": "d2",
+       "note": "room temperature"
+      },
+      {
+       "id": "i6",
+       "q": 65,
+       "u": "g",
+       "n": "Caster sugar",
+       "k": "sugar",
+       "step": "d2"
+      },
+      {
+       "id": "i7",
+       "q": 6,
+       "u": "g",
+       "n": "Fine sea salt",
+       "k": "salt",
+       "step": "d2",
+       "flat": true
+      },
+      {
+       "id": "i8",
+       "q": 345,
+       "u": "g",
+       "n": "Plain flour",
+       "k": "flour",
+       "step": "d3",
+       "note": "plus a dusting for kneading"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "id": "i9",
+       "q": 110,
+       "u": "g",
+       "n": "Dark brown sugar",
+       "k": "brown-sugar",
+       "step": "f1",
+       "note": "packed"
+      },
+      {
+       "id": "i10",
+       "q": 12,
+       "u": "g",
+       "n": "Ground cinnamon",
+       "k": "cinnamon",
+       "step": "f1",
+       "flat": true
+      },
+      {
+       "id": "i11",
+       "q": 30,
+       "u": "g",
+       "n": "Butter, melted",
+       "k": "butter",
+       "step": "f3",
+       "note": "for brushing the dough"
+      }
+     ]
+    },
+    {
+     "name": "Vanilla glaze",
+     "items": [
+      {
+       "id": "i12",
+       "q": 180,
+       "u": "g",
+       "n": "Icing sugar",
+       "k": "icing-sugar",
+       "step": "t1v",
+       "note": "sifted"
+      },
+      {
+       "id": "i13",
+       "q": 52,
+       "u": "ml",
+       "n": "Milk",
+       "k": "milk",
+       "step": "t1v",
+       "note": "start with 45, loosen from there"
+      },
+      {
+       "id": "i14",
+       "q": 2.5,
+       "u": "ml",
+       "n": "Vanilla extract",
+       "k": "vanilla",
+       "step": "t1v",
+       "sp": "½ tsp",
+       "flat": true
+      }
+     ],
+     "v": [
+      "vanilla"
+     ]
+    },
+    {
+     "name": "Cream cheese frosting",
+     "items": [
+      {
+       "id": "i15",
+       "q": 225,
+       "u": "g",
+       "n": "Full-fat block cream cheese",
+       "k": "cream-cheese",
+       "step": "t1c",
+       "note": "softened, not the tub kind"
+      },
+      {
+       "id": "i16",
+       "q": 55,
+       "u": "g",
+       "n": "Unsalted butter",
+       "k": "butter",
+       "step": "t1c",
+       "note": "room temperature"
+      },
+      {
+       "id": "i17",
+       "q": 240,
+       "u": "g",
+       "n": "Icing sugar",
+       "k": "icing-sugar",
+       "step": "t1c",
+       "note": "the original says 480 g — start here and taste up"
+      },
+      {
+       "id": "i18",
+       "q": 1.25,
+       "u": "ml",
+       "n": "Vanilla extract",
+       "k": "vanilla",
+       "step": "t1c",
+       "sp": "¼ tsp",
+       "flat": true
+      },
+      {
+       "id": "i19",
+       "q": 0,
+       "u": "",
+       "n": "Sea salt",
+       "k": "salt",
+       "step": "t1c",
+       "note": "a pinch, to taste",
+       "flat": true
+      }
+     ],
+     "v": [
+      "cream"
+     ]
+    },
+    {
+     "name": "Lemon glaze",
+     "items": [
+      {
+       "id": "i20",
+       "q": 120,
+       "u": "g",
+       "n": "Icing sugar",
+       "k": "icing-sugar",
+       "step": "t1l"
+      },
+      {
+       "id": "i21",
+       "q": 37,
+       "u": "ml",
+       "n": "Fresh lemon juice",
+       "k": "lemon",
+       "step": "t1l",
+       "note": "start with 30, loosen from there"
+      }
+     ],
+     "v": [
+      "lemon"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Dough",
+     "steps": [
+      {
+       "id": "d1",
+       "t": "Stir [[i1]] warm water, [[i2]] yeast and [[i3]] sugar together in a small bowl. Leave 5 minutes, until foamy on top.",
+       "timer": 300
+      },
+      {
+       "id": "d2",
+       "t": "In a medium bowl, combine [[i4]] melted butter, [[i5]] milk, [[i6]] sugar and [[i7]] salt. Stir in the yeast mixture."
+      },
+      {
+       "id": "d3",
+       "t": "Put [[i8]] flour in a large bowl, pour in the wet mixture and stir until it comes together. It will be sticky."
+      },
+      {
+       "id": "d4",
+       "t": "Knead roughly in the bowl, then turn out onto a floured surface and knead 3–4 minutes until smooth. Shape into a ball."
+      },
+      {
+       "id": "d5",
+       "t": "Butter a large bowl, add the dough, cover, and leave somewhere warm until doubled — about 1 hour.",
+       "timer": 3600
+      }
+     ]
+    },
+    {
+     "name": "Filling and shaping",
+     "steps": [
+      {
+       "id": "f1",
+       "t": "Mix [[i9]] brown sugar and [[i10]] cinnamon together."
+      },
+      {
+       "id": "f2",
+       "t": "Knock back the dough and roll it out on a floured surface to roughly 50 × 35 cm."
+      },
+      {
+       "id": "f3",
+       "t": "Brush with [[i11]] melted butter and scatter the cinnamon sugar over it, leaving a 1 cm border clear."
+      },
+      {
+       "id": "f4",
+       "t": "Starting from a short 35 cm edge, roll tightly into a log. Slice into 12 with a sharp knife."
+      },
+      {
+       "id": "f5",
+       "t": "Sit them cut-side up in the greased dish, cover, and rise 1 hour.",
+       "timer": 3600
+      }
+     ]
+    },
+    {
+     "name": "Baking",
+     "steps": [
+      {
+       "id": "o1",
+       "t": "Heat the oven to 175 °C, or 160 °C fan.",
+       "m": "oven"
+      },
+      {
+       "id": "a1",
+       "t": "Preheat the air fryer to 160 °C. Line the basket with parchment.",
+       "m": "air",
+       "table": {
+        "head": [
+         "Arrangement",
+         "At 160 °C"
+        ],
+        "rows": [
+         [
+          "Packed into a small tin",
+          "18–22 min"
+         ],
+         [
+          "Spaced apart, not touching",
+          "10–14 min"
+         ],
+         [
+          "Done when the centre reads",
+          "88 °C"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "t1v",
+       "t": "Whisk the icing sugar, 45 ml of the milk and the vanilla until smooth. Loosen with the rest of the milk if it's too thick to pour.",
+       "v": [
+        "vanilla"
+       ]
+      },
+      {
+       "id": "t1c",
+       "t": "Beat the cream cheese and butter until smooth, then beat in the icing sugar and vanilla. Add more sugar a spoonful at a time to stiffen. Salt to taste.",
+       "v": [
+        "cream"
+       ]
+      },
+      {
+       "id": "t1l",
+       "t": "Whisk the icing sugar with 30 ml of the lemon juice, adding more until it pours in a smooth ribbon.",
+       "v": [
+        "lemon"
+       ]
+      },
+      {
+       "id": "o2",
+       "t": "Uncover and bake 25–30 minutes, until lightly golden.",
+       "m": "oven",
+       "timer": 1500
+      },
+      {
+       "id": "a2",
+       "t": "Air fry in batches of 4–6, leaving space between the rolls. Lay parchment over the tops halfway if they colour fast — tuck it under, or it will lift into the element.",
+       "m": "air"
+      },
+      {
+       "id": "z1",
+       "t": "Cool for 10 minutes, then glaze and serve warm.",
+       "timer": 600
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Overnight",
+     "t": "Assemble to the end of shaping, cover tightly and refrigerate instead of the second rise. Next morning, stand at room temperature for an hour, then bake as written."
+    },
+    {
+     "b": "Air fryer batching",
+     "t": "Twelve rolls will not fit. Crowding is the main cause of doughy middles — air fryers heat from above, so rolls that touch look done outside and stay raw inside."
+    },
+    {
+     "b": "Dairy-free",
+     "t": "Almond milk for the milk, melted coconut oil for the butter. There are no eggs in this dough, so that's the whole swap."
+    },
+    {
+     "b": "On the flour weight",
+     "t": "345 g assumes 125 g per cup. Some bakers work to 120 g, which would put you at 330 g — worth trying if your dough runs slack."
+    },
+    {
+     "b": "On the frosting",
+     "t": "The cream cheese quantity here is already halved from the original. Several bakers found the full 480 g of icing sugar overwhelming. Taste before you add more."
+    }
+   ],
+   "serve": "Warm, glazed ten minutes out of the oven or air fryer.",
+   "keeps": "Airtight at room temperature, 2 days. Or freeze wrapped, up to 3 months; thaw overnight and reheat covered at 175 °C, glazing after.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "esponjos-xocolata",
+   "chapter": "sweet",
+   "title": "Esponjós de Xocolata",
+   "kicker": "Sweet · no-bake · chocolate biscuit fridge cake",
+   "sources": [
+    {
+     "n": "Your Catalan cookbook, recipe 4",
+     "url": ""
+    }
+   ],
+   "baseYield": 1,
+   "yieldUnit": "cake (20 × 11 cm tin)",
+   "kit": [
+    "saucepan",
+    "fridge"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 265,
+   "variants": [
+    {
+     "id": "hers",
+     "label": "Your version (less butter)"
+    },
+    {
+     "id": "orig",
+     "label": "Original"
+    }
+   ],
+   "defaultVariant": "hers",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "25 min"
+    },
+    {
+     "label": "Fridge",
+     "value": "4 hours or more"
+    },
+    {
+     "label": "Tin",
+     "value": "20 × 11 cm loaf"
+    }
+   ],
+   "readFirst": {
+    "lede": "It's made with biscuits, but you'd never guess. Soft, rich, and eaten cold from the fridge.",
+    "items": [
+     {
+      "t": "Very low heat",
+      "b": "The chocolate mixture must not boil. Take it off as soon as it's smooth."
+     },
+     {
+      "t": "Fold, don't stir",
+      "b": "Fold the whites in gently so the cake stays light."
+     },
+     {
+      "t": "The eggs are raw",
+      "b": "Crack each egg into a separate bowl first, keep the cake in the fridge, and eat it the day it's made. Not for pregnant people; pasteurised egg is the safer swap."
+     }
+    ],
+    "first": "Done looks like: firm enough to slice straight from the fridge."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Break the chocolate and the biscuits into pieces"
+    },
+    {
+     "id": "p2",
+     "t": "Crack each egg into a cup first, then separate yolks and whites into two clean bowls"
+    },
+    {
+     "id": "p3",
+     "t": "Line the tin with a strip of foil"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Melted together",
+     "items": [
+      {
+       "id": "choc",
+       "q": 200,
+       "u": "g",
+       "n": "Dark chocolate",
+       "k": "dark-chocolate",
+       "step": [
+        "e1",
+        "e1o"
+       ],
+       "note": "in pieces"
+      },
+      {
+       "id": "butter-o",
+       "q": 200,
+       "u": "g",
+       "n": "Butter",
+       "k": "butter",
+       "step": "e1o",
+       "v": [
+        "orig"
+       ]
+      },
+      {
+       "id": "butter-h",
+       "q": 100,
+       "u": "g",
+       "n": "Butter",
+       "k": "butter",
+       "step": "e1",
+       "v": [
+        "hers"
+       ]
+      },
+      {
+       "id": "oilh",
+       "q": 50,
+       "u": "g",
+       "n": "Olive oil",
+       "k": "oil",
+       "step": "e1",
+       "v": [
+        "hers"
+       ],
+       "note": "from your margin note; see Notes"
+      },
+      {
+       "id": "coffee",
+       "q": 4,
+       "u": "g",
+       "n": "Instant coffee",
+       "k": "instant-coffee",
+       "step": [
+        "e1",
+        "e1o"
+       ],
+       "sp": "2 tsp",
+       "flat": true
+      },
+      {
+       "id": "water",
+       "q": 30,
+       "u": "ml",
+       "n": "Water",
+       "k": "water",
+       "step": [
+        "e1",
+        "e1o"
+       ],
+       "sp": "2 tbsp"
+      },
+      {
+       "id": "rum",
+       "q": 30,
+       "u": "ml",
+       "n": "Rum",
+       "k": "rum",
+       "step": [
+        "e1",
+        "e1o"
+       ],
+       "opt": true,
+       "note": "optional",
+       "sp": "2 tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Then",
+     "items": [
+      {
+       "id": "sugar",
+       "q": 25,
+       "u": "g",
+       "n": "Sugar",
+       "k": "sugar",
+       "step": "e3",
+       "sp": "2 tbsp"
+      },
+      {
+       "id": "eggs",
+       "q": 2,
+       "u": "",
+       "n": "Eggs",
+       "k": "eggs",
+       "step": "e4",
+       "note": "very fresh, separated"
+      },
+      {
+       "id": "biscuits",
+       "q": 120,
+       "u": "g",
+       "n": "Maria biscuits",
+       "k": "maria-biscuits",
+       "step": "e4",
+       "note": "about 20, broken into pieces"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Mix",
+     "steps": [
+      {
+       "id": "e1",
+       "t": "Put the saucepan on very low heat with [[choc]] chocolate, [[butter-h]] butter, [[oilh]] olive oil, [[coffee]] instant coffee, [[water]] water and [[rum]] rum.",
+       "v": [
+        "hers"
+       ]
+      },
+      {
+       "id": "e1o",
+       "t": "Put the saucepan on very low heat with [[choc]] chocolate, [[butter-o]] butter, [[coffee]] instant coffee, [[water]] water and [[rum]] rum.",
+       "v": [
+        "orig"
+       ]
+      },
+      {
+       "id": "e2",
+       "t": "Stir well until you have a smooth paste. Don't let it boil."
+      },
+      {
+       "id": "e3",
+       "t": "Take it off the heat, add [[sugar]] sugar and keep stirring."
+      },
+      {
+       "id": "e4",
+       "t": "Separate [[eggs]] eggs. Add the yolks to the chocolate with [[biscuits]] biscuits."
+      },
+      {
+       "id": "e5",
+       "t": "Whisk the whites to stiff peaks and fold them into the chocolate gently."
+      }
+     ]
+    },
+    {
+     "name": "Set",
+     "steps": [
+      {
+       "id": "e6",
+       "t": "Lay a strip of foil in a loaf tin of about 20 × 11 cm and pour the mixture in."
+      },
+      {
+       "id": "e7",
+       "t": "Refrigerate for at least 4 hours.",
+       "timer": 14400
+      },
+      {
+       "id": "e8",
+       "t": "When you serve it, turn it out of the tin onto a nice plate."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Your margin note",
+     "t": "Next to the butter your book says '100 mantega + 50 oli d…'. The end is cut off in the photo, so olive oil is assumed. Change it with Edit if it was another oil."
+    },
+    {
+     "b": "Biscuits",
+     "t": "20 Maria biscuits weigh about 120 g; one biscuit is 5.6–6.1 g depending on the brand."
+    },
+    {
+     "b": "Coffee",
+     "t": "The book says 'Nescafè': any instant coffee."
+    },
+    {
+     "b": "Raw egg advice",
+     "t": "Spanish public-health guidance for homemade dishes with raw egg: crack eggs into a separate bowl, keep the dish refrigerated at all times, and throw away what isn't eaten the same day. The Spanish health ministry lists homemade mousses and cakes made with raw egg among foods to avoid in pregnancy."
+    }
+   ],
+   "serve": "Cold from the fridge, in slices.",
+   "keeps": "Raw egg: eat it the day it's made.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "empanadillas",
+   "chapter": "bakes",
+   "title": "Empanadillas",
+   "kicker": "Savoury bakes · air fryer · two fillings",
+   "sources": [
+    {
+     "n": "Directo al Paladar (potato and greens)",
+     "url": "https://www.directoalpaladar.com/recetas-vegetarianas/empanadillas-verduras-freidora-aire-receta-aprovechamiento-para-dar-salida-a-sobras-navidad"
+    },
+    {
+     "n": "Consumer (cheese and spinach)",
+     "url": "https://www.consumer.es/?p=144586"
+    }
+   ],
+   "baseYield": 1,
+   "yieldUnit": "batch",
+   "kit": [
+    "saucepan",
+    "air"
+   ],
+   "methods": [
+    "air"
+   ],
+   "defaultMethod": "air",
+   "mins": 50,
+   "variantMins": {
+    "cheese": 100
+   },
+   "variants": [
+    {
+     "id": "potato",
+     "label": "Potato & spinach"
+    },
+    {
+     "id": "cheese",
+     "label": "Cheese & spinach"
+    }
+   ],
+   "defaultVariant": "potato",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "30 min"
+    },
+    {
+     "label": "Air fry",
+     "value": "8 min at 180 °C"
+    },
+    {
+     "label": "Batches",
+     "value": "2–4 at a time"
+    }
+   ],
+   "readFirst": {
+    "lede": "The filling must be cold before it goes in the wrappers.",
+    "items": [
+     {
+      "t": "Cool the filling",
+      "b": "Warm filling softens the wrappers and makes them tear. The cheese filling chills for an hour."
+     },
+     {
+      "t": "Seal well",
+      "b": "Dampen the edge with a little water, fold, and press it closed with a fork."
+     },
+     {
+      "t": "One layer",
+      "b": "Baking paper under them, space between them, and turn them halfway."
+     }
+    ],
+    "first": "Done looks like: golden on both sides and crisp at the edges."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Take the wrappers out of the fridge (or make the dough, recipe linked below)"
+    },
+    {
+     "id": "p2",
+     "t": "Boil the potatoes",
+     "v": [
+      "potato"
+     ]
+    },
+    {
+     "id": "p3",
+     "t": "Thaw and squeeze the spinach"
+    },
+    {
+     "id": "p4",
+     "t": "Chop the spring onion; cut the cheese into small pieces",
+     "v": [
+      "cheese"
+     ]
+    },
+    {
+     "id": "p5",
+     "t": "Beat the egg for brushing"
+    },
+    {
+     "id": "p6",
+     "t": "Cut baking paper to fit the basket"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Wrappers",
+     "items": [
+      {
+       "id": "obleas",
+       "q": 8,
+       "u": "",
+       "n": "Large empanadilla wrappers",
+       "k": "obleas",
+       "step": "a1",
+       "v": [
+        "potato"
+       ],
+       "note": "shop-bought or homemade",
+       "see": "empanadilla-dough"
+      },
+      {
+       "id": "obleas-c",
+       "q": 200,
+       "u": "g",
+       "n": "Empanadilla wrappers",
+       "k": "obleas",
+       "step": "a1c",
+       "v": [
+        "cheese"
+       ],
+       "note": "shop-bought or homemade",
+       "see": "empanadilla-dough"
+      },
+      {
+       "id": "egg",
+       "q": 1,
+       "u": "",
+       "n": "Egg, beaten",
+       "k": "eggs",
+       "step": "a2"
+      }
+     ]
+    },
+    {
+     "name": "Potato & spinach filling",
+     "v": [
+      "potato"
+     ],
+     "items": [
+      {
+       "id": "garlic",
+       "q": 2,
+       "u": "cloves",
+       "n": "Garlic",
+       "k": "garlic",
+       "step": "f1",
+       "note": "grated"
+      },
+      {
+       "id": "oil",
+       "q": 0,
+       "u": "",
+       "n": "Extra virgin olive oil",
+       "k": "oil",
+       "step": "f1",
+       "note": "a little"
+      },
+      {
+       "id": "paprika",
+       "q": 5,
+       "u": "g",
+       "n": "Sweet paprika",
+       "k": "paprika",
+       "step": "f2",
+       "flat": true
+      },
+      {
+       "id": "wine",
+       "q": 50,
+       "u": "ml",
+       "n": "White wine",
+       "k": "white-wine",
+       "step": "f2"
+      },
+      {
+       "id": "bay",
+       "q": 1,
+       "u": "",
+       "n": "Bay leaf",
+       "k": "bay-leaf",
+       "step": "f2"
+      },
+      {
+       "id": "spinach",
+       "q": 200,
+       "u": "g",
+       "n": "Frozen spinach",
+       "k": "frozen-spinach",
+       "step": "f3",
+       "note": "thawed and squeezed"
+      },
+      {
+       "id": "potatoes",
+       "q": 300,
+       "u": "g",
+       "n": "Potatoes",
+       "k": "potatoes",
+       "step": "f4",
+       "note": "2 medium"
+      }
+     ]
+    },
+    {
+     "name": "Cheese & spinach filling",
+     "v": [
+      "cheese"
+     ],
+     "items": [
+      {
+       "id": "butter",
+       "q": 30,
+       "u": "g",
+       "n": "Butter",
+       "k": "butter",
+       "step": "c1"
+      },
+      {
+       "id": "sonion",
+       "q": 40,
+       "u": "g",
+       "n": "Spring onion",
+       "k": "spring-onion",
+       "step": "c1",
+       "note": "finely chopped"
+      },
+      {
+       "id": "cspinach",
+       "q": 150,
+       "u": "g",
+       "n": "Spinach",
+       "k": "frozen-spinach",
+       "step": "c1",
+       "note": "frozen, thawed and squeezed, or fresh and chopped"
+      },
+      {
+       "id": "flour",
+       "q": 30,
+       "u": "g",
+       "n": "Plain flour",
+       "k": "flour",
+       "step": "c2"
+      },
+      {
+       "id": "milk",
+       "q": 250,
+       "u": "ml",
+       "n": "Milk, warm",
+       "k": "milk",
+       "step": "c2"
+      },
+      {
+       "id": "csalt",
+       "q": 4,
+       "u": "g",
+       "n": "Salt",
+       "k": "salt",
+       "step": "c3",
+       "flat": true,
+       "note": "keep it light: the cheese is salty"
+      },
+      {
+       "id": "cheese",
+       "q": 100,
+       "u": "g",
+       "n": "Cured Mahón cheese",
+       "k": "mahon-cheese",
+       "step": "a1c",
+       "note": "in small pieces; or another cured cheese"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Filling",
+     "steps": [
+      {
+       "id": "f1",
+       "t": "Sauté [[garlic]] garlic in a pan with a little olive oil.",
+       "v": [
+        "potato"
+       ]
+      },
+      {
+       "id": "f2",
+       "t": "Add [[paprika]] paprika, then [[wine]] wine and the bay leaf. Simmer about 2 minutes.",
+       "v": [
+        "potato"
+       ],
+       "timer": 120
+      },
+      {
+       "id": "f3",
+       "t": "Add [[spinach]] spinach, cover and cook on low heat about 10 minutes. Season and set aside.",
+       "v": [
+        "potato"
+       ],
+       "timer": 600
+      },
+      {
+       "id": "f4",
+       "t": "Boil [[potatoes]] potatoes in plenty of salted water until tender. Drain, peel, mash with a fork and mix with the spinach. Leave to cool completely.",
+       "v": [
+        "potato"
+       ]
+      },
+      {
+       "id": "c1",
+       "t": "Melt [[butter]] butter in the saucepan and sauté [[sonion]] spring onion and [[cspinach]] spinach.",
+       "v": [
+        "cheese"
+       ]
+      },
+      {
+       "id": "c2",
+       "t": "Add [[flour]] flour and let it cook lightly in the butter. Pour in [[milk]] warm milk gradually, stirring all the time, until it thickens.",
+       "v": [
+        "cheese"
+       ]
+      },
+      {
+       "id": "c3",
+       "t": "Add [[csalt]] salt, keeping it slightly under-seasoned. Chill the filling for about 1 hour.",
+       "v": [
+        "cheese"
+       ],
+       "timer": 3600
+      }
+     ]
+    },
+    {
+     "name": "Fill and air fry",
+     "steps": [
+      {
+       "id": "a1",
+       "t": "Divide the cold filling among [[obleas]] wrappers. Dampen the edges with a little water, fold each in half and press firmly to seal.",
+       "v": [
+        "potato"
+       ]
+      },
+      {
+       "id": "a1c",
+       "t": "Spread out [[obleas-c]] wrappers and fill each with the spinach mixture and a couple of pieces of [[cheese]] cheese. Dampen the edges, fold and press closed with a fork.",
+       "v": [
+        "cheese"
+       ]
+      },
+      {
+       "id": "a2",
+       "t": "Brush each empanadilla with [[egg]] beaten egg."
+      },
+      {
+       "id": "a3",
+       "t": "Line the basket with baking paper and lay in as many as fit without touching. Air fry at 180 °C for 8 minutes, turning them halfway.",
+       "m": "air",
+       "timer": 480
+      },
+      {
+       "id": "a4",
+       "t": "Rest them a couple of minutes before serving. Repeat with the rest."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Spinach for chard",
+     "t": "Directo al Paladar uses 200 g chard. Spinach from the freezer is my swap; squeeze it well."
+    },
+    {
+     "b": "Air-frying the cheese version",
+     "t": "Consumer fries these in oil. The air-fryer time is borrowed from the potato version, so check them at 6 minutes."
+    },
+    {
+     "b": "Number of wrappers",
+     "t": "The cheese filling is given for 200 g of wrappers; weigh your pack, as sizes vary."
+    }
+   ],
+   "serve": "As a starter, or with a green salad for a meal.",
+   "keeps": "Best freshly made.",
+   "leads": [
+    {
+     "to": "empanadilla-dough",
+     "t": "Make your own wrappers"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "empanadilla-dough",
+   "chapter": "basics",
+   "title": "Empanadilla Dough",
+   "kicker": "Basics · homemade obleas · olive oil",
+   "sources": [
+    {
+     "n": "Directo al Paladar",
+     "url": "https://www.directoalpaladar.com/recetas-de-panes/receta-masa-empanadillas-mejores-obleas-caseras"
+    }
+   ],
+   "baseYield": 12,
+   "yieldUnit": "wrappers",
+   "kit": [
+    "saucepan"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 50,
+   "variants": [],
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "20 min"
+    },
+    {
+     "label": "Rest",
+     "value": "30 min"
+    },
+    {
+     "label": "Makes",
+     "value": "12 wrappers"
+    }
+   ],
+   "readFirst": {
+    "lede": "A hot-water dough: the flour goes into boiling oil and water.",
+    "items": [
+     {
+      "t": "Boiling, then fast",
+      "b": "Bring the oil and water to the boil, tip in the flour and salt, and stir hard for a minute."
+     },
+     {
+      "t": "Knead while warm",
+      "b": "3–4 minutes by hand, until smooth."
+     },
+     {
+      "t": "Rest it",
+      "b": "30 minutes wrapped in cling film, to cool and relax before rolling."
+     }
+    ],
+    "first": "Done looks like: a smooth, soft dough that rolls out thin without cracking."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Weigh the flour and salt into one bowl"
+    },
+    {
+     "id": "p2",
+     "t": "Have cling film and a rolling pin ready"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Dough",
+     "items": [
+      {
+       "id": "water",
+       "q": 110,
+       "u": "ml",
+       "n": "Water",
+       "k": "water",
+       "step": "d1"
+      },
+      {
+       "id": "oil",
+       "q": 115,
+       "u": "ml",
+       "n": "Extra virgin olive oil",
+       "k": "oil",
+       "step": "d1"
+      },
+      {
+       "id": "flour",
+       "q": 450,
+       "u": "g",
+       "n": "Plain flour",
+       "k": "flour",
+       "step": "d2",
+       "note": "a soft pastry flour is ideal"
+      },
+      {
+       "id": "salt",
+       "q": 5,
+       "u": "g",
+       "n": "Salt",
+       "k": "salt",
+       "step": "d2",
+       "flat": true
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Make",
+     "steps": [
+      {
+       "id": "d1",
+       "t": "Heat [[water]] water and [[oil]] olive oil in the saucepan until they boil."
+      },
+      {
+       "id": "d2",
+       "t": "Tip in [[flour]] flour and [[salt]] salt and stir hard with a spatula for about 1 minute.",
+       "timer": 60
+      },
+      {
+       "id": "d3",
+       "t": "Turn the dough out and knead by hand for 3–4 minutes, until smooth.",
+       "timer": 210
+      },
+      {
+       "id": "d4",
+       "t": "Wrap in cling film and leave to rest and cool for about 30 minutes.",
+       "timer": 1800
+      },
+      {
+       "id": "d5",
+       "t": "Divide into balls and roll each one out thinly with a rolling pin."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Shape",
+     "t": "A cutter or plate as a guide gives even rounds, but rustic ones work."
+    },
+    {
+     "b": "Size",
+     "t": "The source gives 12 wrappers but no diameter."
+    }
+   ],
+   "serve": "Fill straight away.",
+   "keeps": "",
+   "leads": [
+    {
+     "to": "empanadillas",
+     "t": "Fill them: empanadillas"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "mini-quiche",
+   "chapter": "bakes",
+   "title": "Vegetable Quiche",
+   "kicker": "Savoury bakes · air fryer · 10 cm tins",
+   "sources": [
+    {
+     "n": "A Mummy Too",
+     "url": "https://www.amummytoo.co.uk/wprm_print/air-fryer-mini-vegetable-quiches-recipe"
+    },
+    {
+     "n": "Delicious (ready-made pastry)",
+     "url": "https://www.deliciousmagazine.co.uk/recipes/air-fryer-quiche/"
+    }
+   ],
+   "baseYield": 4,
+   "yieldUnit": "10 cm quiches",
+   "kit": [
+    "air"
+   ],
+   "methods": [
+    "air"
+   ],
+   "defaultMethod": "air",
+   "mins": 50,
+   "variantMins": {
+    "shop": 35
+   },
+   "variants": [
+    {
+     "id": "home",
+     "label": "Homemade pastry"
+    },
+    {
+     "id": "shop",
+     "label": "Ready-made pastry"
+    }
+   ],
+   "defaultVariant": "home",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "20 min + chilling"
+    },
+    {
+     "label": "Air fry",
+     "value": "about 18 min at 160 °C"
+    },
+    {
+     "label": "Tin",
+     "value": "10 cm, one at a time"
+    }
+   ],
+   "readFirst": {
+    "lede": "Small tins, so watch the first one and note the time.",
+    "items": [
+     {
+      "t": "Chill the cases",
+      "b": "10 minutes in the fridge helps the pastry hold its shape."
+     },
+     {
+      "t": "Hot start, then lower",
+      "b": "Preheat at 205 °C, then bake at 160 °C."
+     },
+     {
+      "t": "Small pieces",
+      "b": "Thawed peas, sweetcorn or squeezed spinach, chopped small, so the filling sets evenly."
+     }
+    ],
+    "first": "Done looks like: golden pastry and a filling that's firm in the middle, not wobbly."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Make the pastry and chill it",
+     "v": [
+      "home"
+     ]
+    },
+    {
+     "id": "p2",
+     "t": "Unroll the pastry",
+     "v": [
+      "shop"
+     ]
+    },
+    {
+     "id": "p3",
+     "t": "Thaw and chop the vegetables; squeeze spinach dry"
+    },
+    {
+     "id": "p4",
+     "t": "Grate the cheese"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Pastry",
+     "v": [
+      "home"
+     ],
+     "items": [
+      {
+       "id": "flour",
+       "q": 200,
+       "u": "g",
+       "n": "Plain flour",
+       "k": "flour",
+       "step": "h1"
+      },
+      {
+       "id": "butter",
+       "q": 100,
+       "u": "g",
+       "n": "Salted butter, cold, cubed",
+       "k": "butter",
+       "step": "h1"
+      },
+      {
+       "id": "pegg",
+       "q": 1,
+       "u": "",
+       "n": "Egg",
+       "k": "eggs",
+       "step": "h2"
+      },
+      {
+       "id": "water",
+       "q": 15,
+       "u": "ml",
+       "n": "Cold water",
+       "k": "water",
+       "step": "h2",
+       "note": "only if needed, drop by drop",
+       "sp": "up to 1 tbsp"
+      }
+     ]
+    },
+    {
+     "name": "Pastry",
+     "v": [
+      "shop"
+     ],
+     "items": [
+      {
+       "id": "sheet",
+       "q": 1,
+       "u": "",
+       "n": "Sheet of ready-rolled shortcrust pastry",
+       "k": "shortcrust",
+       "step": "r1"
+      }
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      {
+       "id": "veg",
+       "q": 70,
+       "u": "g",
+       "n": "Vegetables, chopped small",
+       "k": "frozen-peas",
+       "step": "b2",
+       "note": "e.g. peas, sweetcorn, squeezed spinach"
+      },
+      {
+       "id": "eggs",
+       "q": 3,
+       "u": "",
+       "n": "Large eggs",
+       "k": "eggs",
+       "step": "b3"
+      },
+      {
+       "id": "milk",
+       "q": 80,
+       "u": "ml",
+       "n": "Whole milk",
+       "k": "milk",
+       "step": "b3"
+      },
+      {
+       "id": "cheese",
+       "q": 35,
+       "u": "g",
+       "n": "Grated cheese",
+       "k": "grated-cheese",
+       "step": "b4"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Pastry",
+     "steps": [
+      {
+       "id": "h1",
+       "t": "Rub [[flour]] flour and [[butter]] butter together until they look like coarse crumbs.",
+       "v": [
+        "home"
+       ]
+      },
+      {
+       "id": "h2",
+       "t": "Add [[pegg]] egg and cut it through with a knife until it clumps. Add cold water only if it's too dry. Knead into a dough; if very soft, chill 15 minutes.",
+       "v": [
+        "home"
+       ],
+       "timer": 900
+      },
+      {
+       "id": "h3",
+       "t": "Roll out on a floured surface to about 5 mm and cut rounds a little bigger than the tin.",
+       "v": [
+        "home"
+       ]
+      },
+      {
+       "id": "r1",
+       "t": "Unroll [[sheet]] pastry and cut rounds a little bigger than the tin.",
+       "v": [
+        "shop"
+       ]
+      },
+      {
+       "id": "h4",
+       "t": "Press a round into the 10 cm tin, up to the rim, pushing out any air. Chill 10 minutes if you have time.",
+       "timer": 600
+      }
+     ]
+    },
+    {
+     "name": "Fill and bake",
+     "steps": [
+      {
+       "id": "b1",
+       "t": "Preheat the air fryer to 205 °C for about 4 minutes.",
+       "m": "air",
+       "timer": 240
+      },
+      {
+       "id": "b2",
+       "t": "Scatter a quarter of [[veg]] vegetables into the case."
+      },
+      {
+       "id": "b3",
+       "t": "Whisk [[eggs]] eggs with [[milk]] milk and pour a quarter into the case."
+      },
+      {
+       "id": "b4",
+       "t": "Sprinkle a quarter of [[cheese]] cheese on top."
+      },
+      {
+       "id": "b5",
+       "t": "Lower the air fryer to 160 °C and bake about 18 minutes, until the pastry is golden and the filling is firm. Repeat with the rest.",
+       "m": "air",
+       "timer": 1080
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Tin size",
+     "t": "A Mummy Too makes 8 minis in muffin trays. In 10 cm tins it should make about 4, so the quarters and the 18 minutes are my adaptation. Check the first one and log the time."
+    },
+    {
+     "b": "Ready-made pastry",
+     "t": "Delicious magazine says shop-bought shortcrust works in its air-fryer quiche."
+    },
+    {
+     "b": "Leftover pastry",
+     "t": "Re-roll the offcuts."
+    }
+   ],
+   "serve": "Warm or cold, with salad.",
+   "keeps": "",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "brownies",
+   "chapter": "sweet",
+   "title": "Air-Fryer Brownies",
+   "kicker": "Sweet · air fryer · small batch",
+   "sources": [
+    {
+     "n": "Foodhow",
+     "url": "https://foodhow.com/can-you-make-brownies-in-an-air-fryer"
+    }
+   ],
+   "baseYield": 2,
+   "yieldUnit": "10 cm dishes",
+   "kit": [
+    "air"
+   ],
+   "methods": [
+    "air"
+   ],
+   "defaultMethod": "air",
+   "mins": 35,
+   "variants": [],
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "10 min"
+    },
+    {
+     "label": "Air fry",
+     "value": "from 10 min at 200 °C"
+    },
+    {
+     "label": "Dish",
+     "value": "10 cm, lined"
+    }
+   ],
+   "readFirst": {
+    "lede": "Fudgy or set is decided by a minute or two.",
+    "items": [
+     {
+      "t": "Fold, don't beat",
+      "b": "Once the flour is in, fold just until no dry spots remain. Overmixing makes them tough."
+     },
+     {
+      "t": "About 2.5 cm deep",
+      "b": "Keep the batter about 1 inch thick. In a 10 cm dish that's about half the batter, so bake two batches."
+     },
+     {
+      "t": "Check early",
+      "b": "Extra fudgy at 10–11 minutes, more set at 13–15. The middle can look slightly underdone."
+     }
+    ],
+    "first": "Done looks like: a glossy top with small cracks and edges pulling away from the dish."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Bring the eggs to room temperature"
+    },
+    {
+     "id": "p2",
+     "t": "Line the 10 cm dish with baking paper"
+    },
+    {
+     "id": "p3",
+     "t": "Break up the chocolate"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Batter",
+     "items": [
+      {
+       "id": "choc",
+       "q": 45,
+       "u": "g",
+       "n": "Dark chocolate",
+       "k": "dark-chocolate",
+       "step": "m1"
+      },
+      {
+       "id": "butter",
+       "q": 40,
+       "u": "g",
+       "n": "Butter",
+       "k": "butter",
+       "step": "m1",
+       "sp": "3 tbsp"
+      },
+      {
+       "id": "eggs",
+       "q": 2,
+       "u": "",
+       "n": "Eggs, room temperature",
+       "k": "eggs",
+       "step": "m2"
+      },
+      {
+       "id": "sugar",
+       "q": 75,
+       "u": "g",
+       "n": "Sugar",
+       "k": "sugar",
+       "step": "m2",
+       "sp": "⅓ cup"
+      },
+      {
+       "id": "vanilla",
+       "q": 4,
+       "u": "g",
+       "n": "Vanilla extract",
+       "k": "vanilla",
+       "step": "m3",
+       "sp": "1 tsp",
+       "flat": true
+      },
+      {
+       "id": "oil",
+       "q": 8,
+       "u": "ml",
+       "n": "Cooking oil",
+       "k": "oil",
+       "step": "m3",
+       "sp": "2 tsp"
+      },
+      {
+       "id": "flour",
+       "q": 40,
+       "u": "g",
+       "n": "Plain flour",
+       "k": "flour",
+       "step": "m4",
+       "sp": "⅓ cup"
+      },
+      {
+       "id": "cocoa",
+       "q": 15,
+       "u": "g",
+       "n": "Cocoa powder (Dutch-processed)",
+       "k": "cocoa-powder",
+       "step": "m4",
+       "sp": "3 tbsp"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Mix",
+     "steps": [
+      {
+       "id": "m1",
+       "t": "Melt [[choc]] chocolate with [[butter]] butter, in the microwave in short bursts or in a bowl over the saucepan of hot water. Stir until smooth and glossy."
+      },
+      {
+       "id": "m2",
+       "t": "Whisk [[eggs]] eggs with [[sugar]] sugar until fluffy."
+      },
+      {
+       "id": "m3",
+       "t": "Pour in the melted chocolate, then [[vanilla]] vanilla and [[oil]] oil. Mix until glossy."
+      },
+      {
+       "id": "m4",
+       "t": "Sift in [[flour]] flour and [[cocoa]] cocoa and fold gently until no dry spots remain."
+      }
+     ]
+    },
+    {
+     "name": "Air fry",
+     "steps": [
+      {
+       "id": "b1",
+       "t": "Preheat the air fryer to 200 °C.",
+       "m": "air",
+       "timer": 180
+      },
+      {
+       "id": "b2",
+       "t": "Pour half the batter into the lined dish and smooth it, about 2.5 cm deep."
+      },
+      {
+       "id": "b3",
+       "t": "Air fry and check at 10 minutes: fudgy at 10–11, more set at 13–15. A toothpick should come out with a few moist crumbs.",
+       "m": "air",
+       "timer": 600
+      },
+      {
+       "id": "b4",
+       "t": "Lift out with the paper and repeat with the rest of the batter."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Dish size",
+     "t": "Foodhow doesn't give a pan size, only the depth. Two batches in a 10 cm dish is my adaptation; log the time that works."
+    },
+    {
+     "b": "Melting",
+     "t": "The source melts the chocolate in the microwave: 30 seconds, stir, then 10–15 seconds more if needed."
+    }
+   ],
+   "serve": "Slightly warm, or at room temperature.",
+   "keeps": "Airtight at room temperature up to 3 days; or freeze.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "espresso-coffee",
+   "chapter": "drinks",
+   "title": "Coffee",
+   "kicker": "Drinks · espresso machine · three ways",
+   "sources": [
+    {
+     "n": "Clive Coffee (espresso)",
+     "url": "https://clivecoffee.com/blogs/learn/espresso-extraction-time-ratio-a-complete-guide-clive-coffee"
+    },
+    {
+     "n": "Homegrounds (cortado)",
+     "url": "https://www.homegrounds.co/es/cortado-recipe/"
+    }
+   ],
+   "baseYield": 1,
+   "yieldUnit": "cup",
+   "kit": [
+    "espresso"
+   ],
+   "methods": [
+    "espresso"
+   ],
+   "defaultMethod": "espresso",
+   "mins": 5,
+   "variants": [
+    {
+     "id": "espresso",
+     "label": "Espresso"
+    },
+    {
+     "id": "cortado",
+     "label": "Cortado"
+    },
+    {
+     "id": "conleche",
+     "label": "Café con leche"
+    }
+   ],
+   "defaultVariant": "espresso",
+   "meta": [
+    {
+     "label": "Ratio",
+     "value": "1 : 2"
+    },
+    {
+     "label": "Shot",
+     "value": "25–30 s"
+    },
+    {
+     "label": "Weigh",
+     "value": "Coffee and cup"
+    }
+   ],
+   "readFirst": {
+    "lede": "18 g in, 36 g out, in 25–30 seconds. Then change only the grind.",
+    "items": [
+     {
+      "t": "Too fast?",
+      "b": "Under 25 seconds tastes sour and thin: grind finer."
+     },
+     {
+      "t": "Too slow?",
+      "b": "Over 30 seconds turns bitter: grind coarser."
+     },
+     {
+      "t": "Weigh it",
+      "b": "Put the cup on the scale. 36 g of espresso is about 40–50 ml, because of the crema."
+     }
+    ],
+    "first": "Done looks like: a steady stream like warm honey, and a balanced, sweet taste."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Switch the machine on to heat up"
+    },
+    {
+     "id": "p2",
+     "t": "Warm the cup"
+    },
+    {
+     "id": "p3",
+     "t": "Put the cup on the scale"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Espresso",
+     "items": [
+      {
+       "id": "coffee",
+       "q": 18,
+       "u": "g",
+       "n": "Ground coffee, fine",
+       "k": "espresso-coffee",
+       "step": "e1",
+       "note": "for a double shot"
+      },
+      {
+       "id": "shot",
+       "q": 36,
+       "u": "g",
+       "n": "Espresso out",
+       "k": "water",
+       "step": "e2"
+      }
+     ]
+    },
+    {
+     "name": "Milk",
+     "v": [
+      "cortado",
+      "conleche"
+     ],
+     "items": [
+      {
+       "id": "milk-c",
+       "q": 40,
+       "u": "ml",
+       "n": "Milk, steamed or hot",
+       "k": "milk",
+       "step": "e3",
+       "v": [
+        "cortado"
+       ],
+       "note": "about the same as the espresso"
+      },
+      {
+       "id": "milk-l",
+       "q": 50,
+       "u": "ml",
+       "n": "Milk, hot",
+       "k": "milk",
+       "step": "e4",
+       "v": [
+        "conleche"
+       ],
+       "note": "about half and half; more if you like it milder"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Make",
+     "steps": [
+      {
+       "id": "e1",
+       "t": "Dose [[coffee]] coffee into the double basket, level it and tamp evenly."
+      },
+      {
+       "id": "e2",
+       "t": "Start the shot and stop at [[shot]] in the cup, in 25–30 seconds.",
+       "m": "espresso",
+       "timer": 30
+      },
+      {
+       "id": "e3",
+       "t": "Add [[milk-c]] steamed milk: equal parts espresso and milk, in a small glass.",
+       "v": [
+        "cortado"
+       ]
+      },
+      {
+       "id": "e4",
+       "t": "Top up with [[milk-l]] hot milk in a bigger cup, about half coffee, half milk. It doesn't need foam.",
+       "v": [
+        "conleche"
+       ]
+      },
+      {
+       "id": "e5",
+       "t": "Taste, then change the grind for the next one if it was sour or bitter."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "No steam wand?",
+     "t": "Heat the milk in the saucepan until steaming."
+    },
+    {
+     "b": "Sour vs bitter",
+     "t": "Sour and thin means under-extracted (grind finer); bitter and harsh means over-extracted (grind coarser)."
+    },
+    {
+     "b": "Single shot",
+     "t": "About 7–10 g in and 14–20 g out."
+    }
+   ],
+   "serve": "Straight away.",
+   "keeps": "",
+   "leads": [
+    {
+     "to": "hot-cocoa",
+     "t": "Mocha: espresso in the hot cocoa"
+    }
+   ],
+   "log": []
+  },
+  {
+   "id": "hot-cocoa",
+   "chapter": "drinks",
+   "title": "Hot Cocoa",
+   "kicker": "Drinks · saucepan · four minutes",
+   "sources": [
+    {
+     "n": "Good Cheap Eats",
+     "url": "https://goodcheapeats.com/stovetop-hot-cocoa/"
+    }
+   ],
+   "baseYield": 2,
+   "yieldUnit": "mugs",
+   "kit": [
+    "saucepan"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 5,
+   "variants": [
+    {
+     "id": "classic",
+     "label": "Classic"
+    },
+    {
+     "id": "mocha",
+     "label": "Mocha"
+    }
+   ],
+   "defaultVariant": "classic",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "4 min"
+    },
+    {
+     "label": "Cocoa",
+     "value": "Unsweetened"
+    },
+    {
+     "label": "Milk",
+     "value": "Any kind"
+    }
+   ],
+   "readFirst": {
+    "lede": "Dissolve the cocoa first, then add the milk.",
+    "items": [
+     {
+      "t": "Cocoa, not cocoa mix",
+      "b": "Use unsweetened baking cocoa."
+     },
+     {
+      "t": "Paste first",
+      "b": "Whisk the sugar, cocoa and salt with the hot water until smooth, so it doesn't go lumpy."
+     },
+     {
+      "t": "Any milk",
+      "b": "Higher-fat milk makes it richer; plant milk works too."
+     }
+    ],
+    "first": "Done looks like: smooth, steaming, and no specks of dry cocoa."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Boil a little water",
+     "v": [
+      "classic"
+     ]
+    },
+    {
+     "id": "p2",
+     "t": "Pull a double espresso",
+     "v": [
+      "mocha"
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "name": "Cocoa",
+     "items": [
+      {
+       "id": "sugar",
+       "q": 50,
+       "u": "g",
+       "n": "Sugar",
+       "k": "sugar",
+       "step": "k1",
+       "sp": "¼ cup"
+      },
+      {
+       "id": "cocoa",
+       "q": 21,
+       "u": "g",
+       "n": "Unsweetened cocoa powder",
+       "k": "cocoa-powder",
+       "step": "k1",
+       "sp": "¼ cup"
+      },
+      {
+       "id": "salt",
+       "q": 0,
+       "u": "",
+       "n": "Salt",
+       "k": "salt",
+       "step": "k1",
+       "note": "a pinch"
+      },
+      {
+       "id": "water",
+       "q": 60,
+       "u": "ml",
+       "n": "Hot water",
+       "k": "water",
+       "step": "k2",
+       "v": [
+        "classic"
+       ],
+       "sp": "¼ cup"
+      },
+      {
+       "id": "coffee",
+       "q": 60,
+       "u": "ml",
+       "n": "Strong coffee or espresso",
+       "k": "espresso-coffee",
+       "step": "k2m",
+       "v": [
+        "mocha"
+       ],
+       "see": "espresso-coffee"
+      },
+      {
+       "id": "milk",
+       "q": 480,
+       "u": "ml",
+       "n": "Milk",
+       "k": "milk",
+       "step": "k3",
+       "sp": "2 cups"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Make",
+     "steps": [
+      {
+       "id": "k1",
+       "t": "Whisk [[sugar]] sugar, [[cocoa]] cocoa and the salt together in the saucepan."
+      },
+      {
+       "id": "k2",
+       "t": "Whisk in [[water]] hot water until smooth.",
+       "v": [
+        "classic"
+       ]
+      },
+      {
+       "id": "k2m",
+       "t": "Whisk in [[coffee]] strong coffee instead of the water, until smooth.",
+       "v": [
+        "mocha"
+       ]
+      },
+      {
+       "id": "k3",
+       "t": "Add [[milk]] milk and stir until well combined."
+      },
+      {
+       "id": "k4",
+       "t": "Heat over medium-high heat, stirring, until hot. Pour into mugs.",
+       "timer": 120
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Less sweet",
+     "t": "Use less sugar."
+    },
+    {
+     "b": "Honey",
+     "t": "Can replace the sugar; dissolve it fully in the hot water first."
+    },
+    {
+     "b": "Toppings",
+     "t": "Whipped cream, chocolate shavings or cinnamon."
+    }
+   ],
+   "serve": "Hot, with cinnamon if you like.",
+   "keeps": "Fridge, covered; reheat before drinking.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "lemonade",
+   "chapter": "drinks",
+   "title": "Lemonade",
+   "kicker": "Drinks · saucepan · lemon syrup",
+   "sources": [
+    {
+     "n": "The Seasoned Mom",
+     "url": "https://theseasonedmom.com/?p=73570"
+    }
+   ],
+   "baseYield": 6,
+   "yieldUnit": "glasses",
+   "kit": [
+    "saucepan",
+    "fridge"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 30,
+   "variants": [
+    {
+     "id": "classic",
+     "label": "Classic"
+    },
+    {
+     "id": "less",
+     "label": "Less sweet"
+    }
+   ],
+   "defaultVariant": "classic",
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "15 min"
+    },
+    {
+     "label": "Ratio",
+     "value": "1 juice : 1 sugar : 4 water"
+    },
+    {
+     "label": "Makes",
+     "value": "about 1.4 litres"
+    }
+   ],
+   "readFirst": {
+    "lede": "Sugar dissolved in a lemon syrup, so nothing sits gritty at the bottom.",
+    "items": [
+     {
+      "t": "Zest, not pith",
+      "b": "Peel two strips of the yellow layer only; the white pith is bitter."
+     },
+     {
+      "t": "Cool the syrup",
+      "b": "Let it cool completely before mixing."
+     },
+     {
+      "t": "Taste and adjust",
+      "b": "Too sweet or too tart? Add more water."
+     }
+    ],
+    "first": "Done looks like: clear, pale yellow, tart first and sweet after."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Squeeze the lemons"
+    },
+    {
+     "id": "p2",
+     "t": "Put the water for the jug in the fridge"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Lemon syrup",
+     "items": [
+      {
+       "id": "sw",
+       "q": 240,
+       "u": "ml",
+       "n": "Water",
+       "k": "water",
+       "step": [
+        "s1",
+        "s1l"
+       ],
+       "sp": "1 cup"
+      },
+      {
+       "id": "sugar",
+       "q": 200,
+       "u": "g",
+       "n": "Sugar",
+       "k": "sugar",
+       "step": "s1",
+       "v": [
+        "classic"
+       ],
+       "sp": "1 cup"
+      },
+      {
+       "id": "sugar-l",
+       "q": 150,
+       "u": "g",
+       "n": "Sugar",
+       "k": "sugar",
+       "step": "s1l",
+       "v": [
+        "less"
+       ],
+       "sp": "¾ cup"
+      },
+      {
+       "id": "zest",
+       "q": 2,
+       "u": "strips",
+       "n": "Lemon zest",
+       "k": "lemon",
+       "step": [
+        "s1",
+        "s1l"
+       ],
+       "note": "yellow peel only"
+      }
+     ]
+    },
+    {
+     "name": "Jug",
+     "items": [
+      {
+       "id": "juice",
+       "q": 240,
+       "u": "ml",
+       "n": "Fresh lemon juice",
+       "k": "lemon",
+       "step": "j1",
+       "note": "5–6 large or about 8 medium lemons",
+       "sp": "1 cup"
+      },
+      {
+       "id": "water",
+       "q": 720,
+       "u": "ml",
+       "n": "Cold water",
+       "k": "water",
+       "step": "j1",
+       "sp": "3 cups"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Syrup",
+     "steps": [
+      {
+       "id": "s1",
+       "t": "Bring [[sw]] water, [[sugar]] sugar and [[zest]] lemon zest to the boil in the saucepan.",
+       "v": [
+        "classic"
+       ]
+      },
+      {
+       "id": "s1l",
+       "t": "Bring [[sw]] water, [[sugar-l]] sugar and [[zest]] lemon zest to the boil in the saucepan.",
+       "v": [
+        "less"
+       ]
+      },
+      {
+       "id": "s2",
+       "t": "Lower the heat, cover and simmer 5 minutes. Take off the heat, remove the zest and let it cool completely.",
+       "timer": 300
+      }
+     ]
+    },
+    {
+     "name": "Mix",
+     "steps": [
+      {
+       "id": "j1",
+       "t": "In a jug, mix [[water]] cold water, [[juice]] lemon juice and the cooled syrup."
+      },
+      {
+       "id": "j2",
+       "t": "Taste, add more water if needed, and serve over ice."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "Bottled juice",
+     "t": "Works, but tastes less fresh."
+    },
+    {
+     "b": "Honey",
+     "t": "1 cup of honey can replace the sugar; add a little extra water at the end."
+    },
+    {
+     "b": "Pulp",
+     "t": "Strain it out, or leave it in."
+    }
+   ],
+   "serve": "Over ice, with lemon slices or mint.",
+   "keeps": "Fridge up to 5 days, or freeze up to 3 months. Not more than a couple of hours at room temperature.",
+   "leads": [],
+   "log": []
+  },
+  {
+   "id": "yoghurt",
+   "chapter": "basics",
+   "title": "Homemade Yoghurt",
+   "kicker": "Basics · saucepan · overnight",
+   "sources": [
+    {
+     "n": "CONtexto Ganadero",
+     "url": "https://www.contextoganadero.com/blog/hacer-yogures-caseros-sin-yogurtera"
+    },
+    {
+     "n": "Invitado de Invierno (milk, keeping)",
+     "url": "https://invitadoinvierno.com/yogur-casero-energia-solar"
+    }
+   ],
+   "baseYield": 1,
+   "yieldUnit": "litre",
+   "kit": [
+    "saucepan",
+    "fridge"
+   ],
+   "methods": [
+    "saucepan"
+   ],
+   "defaultMethod": "saucepan",
+   "mins": 750,
+   "variants": [],
+   "meta": [
+    {
+     "label": "Hands on",
+     "value": "20 min"
+    },
+    {
+     "label": "Warm",
+     "value": "8 hours, still"
+    },
+    {
+     "label": "Then",
+     "value": "Fridge 3–4 h"
+    }
+   ],
+   "readFirst": {
+    "lede": "Heat, cool to about 45 °C, add yoghurt, then keep it warm and still for 8 hours.",
+    "items": [
+     {
+      "t": "Not above 48 °C",
+      "b": "Above 48 °C the yoghurt bacteria die. Wait until it's about 45 °C before adding the starter; a thermometer helps."
+     },
+     {
+      "t": "Warm and still",
+      "b": "Wrap the jars in a blanket in the warmest spot and don't move or open them for 8 hours. Overnight is easiest."
+     },
+     {
+      "t": "UHT is fine",
+      "b": "UHT or fresh milk both set. Whole milk makes it thicker."
+     }
+    ],
+    "first": "Done looks like: set like a soft gel that pulls away cleanly from the side of the jar."
+   },
+   "prep": [
+    {
+     "id": "p1",
+     "t": "Wash the jars and a spoon well"
+    },
+    {
+     "id": "p2",
+     "t": "Take the yoghurt out of the fridge"
+    },
+    {
+     "id": "p3",
+     "t": "Have a blanket or thick towels ready"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Yoghurt",
+     "items": [
+      {
+       "id": "milk",
+       "q": 1000,
+       "u": "ml",
+       "n": "Whole milk",
+       "k": "milk",
+       "step": "y1",
+       "note": "UHT or fresh"
+      },
+      {
+       "id": "starter",
+       "q": 125,
+       "u": "g",
+       "n": "Plain yoghurt with live cultures",
+       "k": "yoghurt",
+       "step": "y3",
+       "note": "one pot; no sugar or flavouring"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "name": "Make",
+     "steps": [
+      {
+       "id": "y1",
+       "t": "Heat [[milk]] milk in the saucepan until it steams and small bubbles appear at the edge. Take it off just before it boils."
+      },
+      {
+       "id": "y2",
+       "t": "Let it cool to about 45 °C (not above 48 °C)."
+      },
+      {
+       "id": "y3",
+       "t": "Whisk [[starter]] yoghurt with a little of the warm milk, then stir it into the rest."
+      },
+      {
+       "id": "y4",
+       "t": "Pour into clean jars, cover, wrap in a blanket and leave in the warmest spot. Don't move or open them.",
+       "timer": 28800
+      },
+      {
+       "id": "y5",
+       "t": "Put the jars straight in the fridge for at least 3–4 hours to stop the fermentation.",
+       "timer": 10800
+      },
+      {
+       "id": "y6",
+       "t": "Keep about 125 g of this batch as the starter for the next one."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "b": "No yoghurt setting",
+     "t": "Your pressure cooker has no yoghurt button, so this uses the saucepan and a blanket instead."
+    },
+    {
+     "b": "Longer, tangier",
+     "t": "6–12 hours: the longer it ferments, the thicker and sharper it gets."
+    },
+    {
+     "b": "Greek-style",
+     "t": "Replace a third of the milk with cream for a thicker, Greek-style yoghurt (La Nación)."
+    }
+   ],
+   "serve": "Plain, or with fruit, honey or granola.",
+   "keeps": "About a week in the fridge.",
+   "leads": [],
+   "log": []
+  }
+ ]
 }
